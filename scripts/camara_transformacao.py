@@ -1,4 +1,5 @@
 """Funções de limpeza e transformação dos CSVs da Câmara dos Deputados."""
+import math
 import hashlib
 import re
 
@@ -54,16 +55,23 @@ def inteiro(valor: str | None) -> int | None:
         return None
     try:
         return int(float(limpo))
-    except ValueError:
+    except ValueError, OverflowError:
         return None
 
 
 def decimal(valor: str | None) -> float:
     limpo = texto(valor)
+
     if limpo is None:
         return 0.0
-    return float(limpo.replace(",", "."))
 
+    try:
+        val = float(limpo.replace(",", "."))
+        return val if math.isfinite(val) else 0.0
+
+    except (ValueError, OverflowError):
+        return 0.0
+ 
 
 def data_iso(valor: str | None) -> str | None:
     limpo = texto(valor)
