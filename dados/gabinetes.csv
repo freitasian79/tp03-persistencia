@@ -1,0 +1,649 @@
+﻿id_deputado;nome;siglaPartido;siglaUf;predio;sala;andar;telefone;email;situacao
+100689;Hildo do Candango;REPUBLICANOS;GO;;;;;;Suplência
+103758;Luciano Azevedo;PSD;RS;;;;;;Suplência
+104552;342;PP;AC;4;342;3;3215-5342;dep.socorroneri@camara.leg.br;Exercício
+107283;232;PT;PR;4;232;2;3215-5232;dep.gleisihoffmann@camara.leg.br;Exercício
+107970;658;PP;MG;4;658;6;3215-5658;dep.anapaulaleao@camara.leg.br;Exercício
+109429;724;UNIÃO;RN;4;724;7;3215-5724;dep.benesleocadio@camara.leg.br;Exercício
+115200;Raniery Paulino;REPUBLICANOS;PB;;;;;;Suplência
+116379;Darci de Matos;PSD;SC;;;;;;Suplência
+121948;419;PP;GO;4;419;4;3215-5419;dep.adrianodobaldy@camara.leg.br;Exercício
+122158;727;PSD;RJ;4;727;7;3215-5727;dep.pedropaulo@camara.leg.br;Exercício
+122195;Leonardo Gadelha;PODE;PB;;;;;;Suplência
+122974;814;UNIÃO;MA;4;814;8;3215-5814;dep.pedrolucasfernandes@camara.leg.br;Exercício
+123086;640;PP;PI;4;640;6;3215-5640;dep.atilamlira@camara.leg.br;Exercício
+123756;544;MDB;AC;4;544;5;3215-5544;dep.antonialucia@camara.leg.br;Exercício
+128760;Paulo Marinho Jr;PL;MA;;;;;;Suplência
+129618;Gorete Pereira;MDB;CE;;;;;;Suplência
+132504;Enio Verri;PT;PR;;;;;;Vacância
+133439;940;PDT;CE;4;940;9;3215-5940;dep.andrefigueiredo@camara.leg.br;Exercício
+133810;258;PL;RS;4;258;2;3215-5258;dep.marcelomoraes@camara.leg.br;Exercício
+136811;604;PP;RS;4;604;6;3215-5604;dep.afonsohamm@camara.leg.br;Exercício
+137070;204;PSDB;TO;4;204;2;3215-5204;dep.vicentinhojunior@camara.leg.br;Exercício
+138286;Luciano Alves;PSD;PR;;;;;;Suplência
+139285;913;PSB;BA;4;913;9;3215-5913;dep.lidicedamata@camara.leg.br;Exercício
+141391;245;CIDADANIA;SP;4;245;2;3215-5245;dep.arnaldojardim@camara.leg.br;Exercício
+141398;808;PT;SP;4;808;8;3215-5808;dep.carloszarattini@camara.leg.br;Exercício
+141408;710;MDB;MA;4;710;7;3215-5710;dep.cleberverde@camara.leg.br;Exercício
+141411;522;PP;MS;4;522;5;3215-5522;dep.dagobertonogueira@camara.leg.br;Exercício
+141421;628;PP;PE;4;628;6;3215-5628;dep.eduardodafonte@camara.leg.br;Exercício
+141431;662;UNIÃO;PE;4;662;6;3215-5662;dep.fernandocoelhofilho@camara.leg.br;Exercício
+141450;886;PSD;RJ;3;886;;3215-5886;dep.hugoleal@camara.leg.br;Exercício
+141456;548;PT;SP;4;548;5;3215-5548;dep.jilmartatto@camara.leg.br;Exercício
+141458;928;PL;BA;4;928;9;3215-5928;dep.joaocarlosbacelar@camara.leg.br;Exercício
+141459;439;PP;RN;4;439;4;3215-5439;dep.joaomaia@camara.leg.br;Exercício
+141464;319;PT;CE;4;319;3;3215-5319;dep.joseairtonfelixcirilo@camara.leg.br;Exercício
+141470;José Guimarães;PT;CE;;;;;;Licença
+141480;Lázaro Botelho;PP;TO;;;;;;Suplência
+141485;974;UNIÃO;RS;3;974;;3215-5974;dep.luizcarlosbusato@camara.leg.br;Exercício
+141487;433;UNIÃO;MG;4;433;4;3215-5433;dep.luizfernandofaria@camara.leg.br;Exercício
+141488;684;PT;SP;3;684;;3215-5684;dep.pauloteixeira@camara.leg.br;Exercício
+141516;718;PSDB;MG;4;718;7;3215-5718;dep.pauloabiackel@camara.leg.br;Exercício
+141518;241;SOLIDARIEDADE;SP;4;241;2;3215-5241;dep.paulinhodaforca@camara.leg.br;Exercício
+141531;701;UNIÃO;MG;4;701;7;3215-5701;dep.rodrigodecastro@camara.leg.br;Exercício
+141533;542;PSB;DF;4;542;5;3215-5542;dep.rodrigorollemberg@camara.leg.br;Exercício
+141555;356;PL;SP;4;356;3;3215-5356;dep.viniciuscarvalho@camara.leg.br;Exercício
+143084;876;PODE;TO;3;876;;3215-5876;dep.tiagodimas@camara.leg.br;Exercício
+143632;546;PSD;CE;4;546;5;3215-5546;dep.domingosneto@camara.leg.br;Exercício
+143942;Caio Vianna;PSD;RJ;;;;;;Suplência
+150418;326;REPUBLICANOS;BA;4;326;3;3215-5326;dep.marciomarinho@camara.leg.br;Exercício
+152605;362;PSOL;RJ;4;362;3;3215-5362;dep.glauberbraga@camara.leg.br;Exercício
+153423;822;MDB;PA;4;822;8;3215-5822;dep.renilcenicodemos@camara.leg.br;Exercício
+154178;926;REPUBLICANOS;SP;4;926;9;3215-5926;dep.miltonvieira@camara.leg.br;Exercício
+154700;Paulo Soares;PODE;SP;;;;;;Suplência
+156190;958;NOVO;RS;4;958;9;3215-5958;dep.marcelvanhattem@camara.leg.br;Exercício
+157130;360;PSD;PE;4;360;3;3215-5360;dep.tuliogadelha@camara.leg.br;Exercício
+160161;929;PSDB;RJ;4;929;9;3215-5929;dep.marceloqueiroz@camara.leg.br;Exercício
+160508;305;PT;BA;4;305;3;3215-5305;dep.afonsoflorence@camara.leg.br;Exercício
+160510;632;AVANTE;MG;4;632;6;3215-5632;dep.luistibe@camara.leg.br;Exercício
+160512;212;SOLIDARIEDADE;RJ;4;212;2;3215-5212;dep.aureoribeiro@camara.leg.br;Exercício
+160517;839;PSB;ES;4;839;8;3215-5839;dep.paulofolletto@camara.leg.br;Exercício
+160518;250;PSD;MG;4;250;2;3215-5250;dep.welitonprado@camara.leg.br;Exercício
+160527;735;PP;PB;4;735;7;3215-5735;dep.aguinaldoribeiro@camara.leg.br;Exercício
+160531;Jhonatan de Jesus;REPUBLICANOS;RR;;;;;;Vacância
+160535;196;PT;RS;3;196;;3215-5196;dep.marcon@camara.leg.br;Exercício
+160538;873;PT;RS;3;873;;3215-5873;dep.bohngass@camara.leg.br;Exercício
+160541;17;PP;AL;x;17;;3215-5969;dep.arthurlira@camara.leg.br;Exercício
+160545;841;UNIÃO;SP;4;841;8;3215-5841;dep.alexandreleite@camara.leg.br;Exercício
+160548;716;PSB;SP;4;716;7;3215-5716;dep.jonasdonizette@camara.leg.br;Exercício
+160552;971;PSD;RS;3;971;;3215-5971;dep.danrleidedeushinterholz@camara.leg.br;Exercício
+160553;495;PSD;BA;3;495;;3215-5495;dep.antoniobrito@camara.leg.br;Exercício
+160556;762;PT;MG;4;762;7;3215-5762;dep.padrejoao@camara.leg.br;Exercício
+160558;416;PL;SP;4;416;4;3215-5416;dep.paulofreirecosta@camara.leg.br;Exercício
+160559;238;MDB;RS;4;238;2;3215-5238;dep.alceumoreira@camara.leg.br;Exercício
+160561;785;PL;SP;3;785;;3215-5785;dep.missionariojoseolimpio@camara.leg.br;Exercício
+160569;954;PT;BA;4;954;9;3215-5954;dep.waldenorpereira@camara.leg.br;Exercício
+160575;203;PT;DF;4;203;2;3215-5203;dep.erikakokay@camara.leg.br;Exercício
+160588;307;PSD;MG;4;307;3;3215-5307;dep.diegoandrade@camara.leg.br;Exercício
+160591;852;PL;AP;4;852;8;3215-5852;dep.viniciusgurgel@camara.leg.br;Exercício
+160592;613;PT;PR;4;613;6;3215-5613;dep.zecadirceu@camara.leg.br;Exercício
+160598;738;MDB;GO;4;738;7;3215-5738;dep.flaviamorais@camara.leg.br;Exercício
+160599;736;PP;MG;4;736;7;3215-5736;dep.dimasfabiano@camara.leg.br;Exercício
+160600;830;UNIÃO;BA;4;830;8;3215-5830;dep.arthuroliveiramaia@camara.leg.br;Exercício
+160601;254;PL;SP;4;254;2;3215-5254;dep.pr.marcofeliciano@camara.leg.br;Exercício
+160604;229;PT;SC;4;229;2;3215-5229;dep.pedrouczai@camara.leg.br;Exercício
+160610;887;PT;BA;3;887;;3215-5887;dep.valmirassuncao@camara.leg.br;Exercício
+160621;221;PSD;PR;4;221;2;3215-5221;dep.sandroalex@camara.leg.br;Exercício
+160629;610;PODE;PB;4;610;6;3215-5610;dep.romerorodrigues@camara.leg.br;Exercício
+160632;608;UNIÃO;MG;4;608;6;3215-5608;dep.zesilva@camara.leg.br;Exercício
+160635;536;PODE;PB;4;536;5;3215-5536;dep.ruycarneiro@camara.leg.br;Exercício
+160640;321;PL;MG;4;321;3;3215-5321;dep.erosbiondini@camara.leg.br;Exercício
+160641;530;PCdoB;AP;4;530;5;3215-5530;dep.professoramarcivania@camara.leg.br;Exercício
+160642;906;PSDB;PE;4;906;9;3215-5906;dep.pastoreurico@camara.leg.br;Exercício
+160665;314;REPUBLICANOS;PE;4;314;3;3215-5314;dep.augustocoutinho@camara.leg.br;Exercício
+160666;912;PDT;BA;4;912;9;3215-5912;dep.felixmendoncajunior@camara.leg.br;Exercício
+160673;872;PL;RS;3;872;;3215-5872;dep.giovanicherini@camara.leg.br;Exercício
+160674;237;REPUBLICANOS;PB;4;237;2;3215-5237;dep.hugomotta@camara.leg.br;Exercício
+160758;345;PL;MG;4;345;3;3215-5345;dep.domingossavio@camara.leg.br;Exercício
+160976;404;PSD;SP;4;404;4;3215-5404;dep.tiririca@camara.leg.br;Exercício
+161440;801;MDB;SC;4;801;8;3215-5801;dep.pezenti@camara.leg.br;Exercício
+161550;837;PL;MG;4;837;8;3215-5837;dep.emidinhomadeira@camara.leg.br;Exercício
+162067;337;PT;SP;4;337;3;3215-5337;dep.kikoceleguim@camara.leg.br;Exercício
+162332;907;PSD;PR;4;907;9;3215-5907;dep.luiznishimori@camara.leg.br;Exercício
+163321;Ronaldo Nogueira;REPUBLICANOS;RS;;;;;;Suplência
+164360;Carmen Zanotto;CIDADANIA;SC;;;;;;Vacância
+165470;945;PL;SE;4;945;9;3215-5945;dep.rodrigovaladares@camara.leg.br;Exercício
+166402;934;PL;GO;4;934;9;3215-5934;dep.magdamofatto@camara.leg.br;Exercício
+171139;Loreny;SOLIDARIEDADE;SP;;;;;;Suplência
+171617;671;PT;AL;3;671;;3215-5671;dep.paulao@camara.leg.br;Exercício
+171623;410;PSD;SE;4;410;4;3215-5410;dep.fabioreis@camara.leg.br;Exercício
+171786;343;PT;MG;4;343;3;3215-5343;dep.miguelangelo@camara.leg.br;Exercício
+175765;904;PODE;SP;4;904;9;3215-5904;dep.ribamarsilva@camara.leg.br;Exercício
+178829;883;PL;SP;3;883;;3215-5883;dep.capitaoaugusto@camara.leg.br;Exercício
+178831;445;PP;AP;4;445;4;3215-5445;dep.andreabdon@camara.leg.br;Exercício
+178832;454;PSD;PR;4;454;4;3215-5454;dep.leandre@camara.leg.br;Exercício
+178835;528;PDT;RS;4;528;5;3215-5528;dep.afonsomotta@camara.leg.br;Exercício
+178843;722;UNIÃO;AL;4;722;7;3215-5722;dep.marxbeltrao@camara.leg.br;Exercício
+178854;332;UNIÃO;BA;4;332;3;3215-5332;dep.elmarnascimento@camara.leg.br;Exercício
+178857;393;PT;BA;3;393;;3215-5393;dep.jorgesolla@camara.leg.br;Exercício
+178858;424;PSB;BA;4;424;4;3215-5424;dep.marionegromontejr@camara.leg.br;Exercício
+178860;422;UNIÃO;BA;4;422;4;3215-5422;dep.pauloazi@camara.leg.br;Exercício
+178866;713;REDE;CE;4;713;7;3215-5713;dep.luiziannelins@camara.leg.br;Exercício
+178871;443;REPUBLICANOS;ES;4;443;4;3215-5443;dep.evairvieirademelo@camara.leg.br;Exercício
+178873;679;PT;ES;3;679;;3215-5679;dep.heldersalomao@camara.leg.br;Exercício
+178876;511;MDB;GO;4;511;5;3215-5511;dep.celiosilveira@camara.leg.br;Exercício
+178881;931;REPUBLICANOS;MA;4;931;9;3215-5931;dep.aluisiomendes@camara.leg.br;Exercício
+178882;558;PP;MA;4;558;5;3215-5558;dep.andrefufuca@camara.leg.br;Exercício
+178884;734;MDB;MA;4;734;7;3215-5734;dep.hildorocha@camara.leg.br;Exercício
+178886;222;PSDB;MA;4;222;2;3215-5222;dep.juscelinofilho@camara.leg.br;Exercício
+178887;773;PT;MA;3;773;;3215-5773;dep.rubenspereirajunior@camara.leg.br;Exercício
+178895;721;PSD;MG;4;721;7;3215-5721;dep.misaelvarella@camara.leg.br;Exercício
+178896;932;MDB;MG;4;932;9;3215-5932;dep.newtoncardosojr@camara.leg.br;Exercício
+178905;602;UNIÃO;MT;4;602;6;3215-5602;dep.fabiogarcia@camara.leg.br;Exercício
+178908;884;PL;PA;3;884;;3215-5884;dep.delegadoedermauro@camara.leg.br;Exercício
+178909;Hélio Leite;UNIÃO;PA;;;;;;Vacância
+178910;334;PL;PA;4;334;3;3215-5334;dep.joaquimpassarinho@camara.leg.br;Exercício
+178927;220;PV;PR;4;220;2;3215-5220;dep.alielmachado@camara.leg.br;Exercício
+178929;910;UNIÃO;PR;4;910;9;3215-5910;dep.diegogarcia@camara.leg.br;Exercício
+178931;427;PSB;PR;4;427;4;3215-5427;dep.lucianoducci@camara.leg.br;Exercício
+178933;702;MDB;PR;4;702;7;3215-5702;dep.sergiosouza@camara.leg.br;Exercício
+178934;902;PP;PR;4;902;9;3215-5902;dep.toninhowandscheer@camara.leg.br;Exercício
+178937;336;PL;RJ;4;336;3;3215-5336;dep.altineucortes@camara.leg.br;Exercício
+178943;310;PSDB;RJ;4;310;3;3215-5310;dep.marcossoares@camara.leg.br;Exercício
+178945;438;REPUBLICANOS;RJ;4;438;4;3215-5438;dep.rosangelagomes@camara.leg.br;Exercício
+178946;324;PL;RJ;4;324;3;3215-5324;dep.sorayasantos@camara.leg.br;Exercício
+178947;560;PL;RJ;4;560;5;3215-5560;dep.sostenescavalcante@camara.leg.br;Exercício
+178954;918;PL;RO;4;918;9;3215-5918;dep.luciomosquini@camara.leg.br;Exercício
+178962;686;REPUBLICANOS;RS;3;686;;3215-5686;dep.carlosgomes@camara.leg.br;Exercício
+178963;228;PP;RS;4;228;2;3215-5228;dep.covattifilho@camara.leg.br;Exercício
+178964;680;PSD;RS;3;680;;3215-5680;dep.heitorschuch@camara.leg.br;Exercício
+178966;418;REPUBLICANOS;SC;4;418;4;3215-5418;dep.geovaniadesa@camara.leg.br;Exercício
+178970;605;PT;SE;4;605;6;3215-5605;dep.joaodaniel@camara.leg.br;Exercício
+178972;205;CIDADANIA;SP;4;205;2;3215-5205;dep.alexmanente@camara.leg.br;Exercício
+178975;829;MDB;SP;4;829;8;3215-5829;dep.baleiarossi@camara.leg.br;Exercício
+178983;331;PL;SP;4;331;3;3215-5331;dep.marcioalvino@camara.leg.br;Exercício
+178985;835;PL;SP;4;835;8;3215-5835;dep.miguellombardi@camara.leg.br;Exercício
+178986;502;PT;SP;4;502;5;3215-5502;dep.niltotatto@camara.leg.br;Exercício
+178987;217;PCdoB;SP;4;217;2;3215-5217;dep.orlandosilva@camara.leg.br;Exercício
+178989;717;PODE;SP;4;717;7;3215-5717;dep.renataabreu@camara.leg.br;Exercício
+178992;823;PSD;SP;4;823;8;3215-5823;dep.vitorlippi@camara.leg.br;Exercício
+178993;214;UNIÃO;TO;4;214;2;3215-5214;dep.carloshenriquegaguim@camara.leg.br;Exercício
+178997;809;UNIÃO;CE;4;809;8;3215-5809;dep.mosesrodrigues@camara.leg.br;Exercício
+179000;824;PL;MG;4;824;8;3215-5824;dep.marceloalvaroantonio@camara.leg.br;Exercício
+179001;843;MDB;RS;4;843;8;3215-5843;dep.marciobiolchi@camara.leg.br;Exercício
+180214;423;UNIÃO;RR;4;423;4;3215-5423;dep.pastordiniz@camara.leg.br;Exercício
+182146;Wolmer Araújo;SOLIDARIEDADE;MA;;;;;;Suplência
+188097;624;PT;PI;4;624;6;3215-5624;dep.merlongsolano@camara.leg.br;Exercício
+191923;811;PT;PI;4;811;8;3215-5811;dep.flavionogueira@camara.leg.br;Exercício
+194260;Nivaldo Albuquerque;UNIÃO;AL;;;;;;Vacância
+198197;340;PL;MG;4;340;3;3215-5340;dep.greyceelias@camara.leg.br;Exercício
+198783;678;PSD;MT;3;678;;3215-5678;dep.emanuelpinheironeto@camara.leg.br;Exercício
+204351;644;PP;MS;4;644;6;3215-5644;dep.dr.luizovando@camara.leg.br;Exercício
+204353;403;UNIÃO;AP;4;403;4;3215-5403;dep.alinegurgel@camara.leg.br;Exercício
+204355;779;PP;ES;3;779;;3215-5779;dep.davitoria@camara.leg.br;Exercício
+204356;223;PP;ES;4;223;2;3215-5223;dep.amaroneto@camara.leg.br;Exercício
+204358;240;REPUBLICANOS;MS;4;240;2;3215-5240;dep.betopereira@camara.leg.br;Exercício
+204360;524;PP;RO;4;524;5;3215-5524;dep.silviacristina@camara.leg.br;Exercício
+204361;925;MDB;SC;4;925;9;3215-5925;dep.carloschiodini@camara.leg.br;Exercício
+204362;407;PL;SC;4;407;4;3215-5407;dep.ricardoguidi@camara.leg.br;Exercício
+204364;248;REPUBLICANOS;TO;4;248;2;3215-5248;dep.eliborges@camara.leg.br;Exercício
+204365;431;NOVO;SC;4;431;4;3215-5431;dep.gilsonmarques@camara.leg.br;Exercício
+204367;194;PL;SC;3;194;;3215-5194;dep.danielfreitas@camara.leg.br;Exercício
+204368;758;UNIÃO;SC;4;758;7;3215-5758;dep.fabioschiochet@camara.leg.br;Exercício
+204369;772;PL;SC;3;772;;3215-5772;dep.carolinedetoni@camara.leg.br;Exercício
+204372;328;REPUBLICANOS;DF;4;328;3;3215-5328;dep.juliocesarribeiro@camara.leg.br;Exercício
+204374;309;PL;DF;4;309;3;3215-5309;dep.biakicis@camara.leg.br;Exercício
+204376;Coronel Armando;PP;SC;;;;;;Suplência
+204378;672;PL;RO;3;672;;3215-5672;dep.coronelchrisostomo@camara.leg.br;Exercício
+204379;414;MDB;AP;4;414;4;3215-5414;dep.acaciofavacho@camara.leg.br;Exercício
+204387;858;PL;PR;4;858;8;3215-5858;dep.sargentofahur@camara.leg.br;Exercício
+204388;518;PL;RS;4;518;5;3215-5518;dep.bibonunes@camara.leg.br;Exercício
+204390;441;PSDB;GO;4;441;4;3215-5441;dep.professoralcides@camara.leg.br;Exercício
+204391;703;UNIÃO;GO;4;703;7;3215-5703;dep.josenelto@camara.leg.br;Exercício
+204394;308;PCdoB;PB;4;308;3;3215-5308;dep.gervasiomaia@camara.leg.br;Exercício
+204395;812;REPUBLICANOS;PR;4;812;8;3215-5812;dep.pedrolupion@camara.leg.br;Exercício
+204396;920;PL;PR;4;920;9;3215-5920;dep.vermelho@camara.leg.br;Exercício
+204398;395;PODE;PR;3;395;;3215-5395;dep.felipefrancischini@camara.leg.br;Exercício
+204404;905;PSD;RS;4;905;9;3215-5905;dep.lucasredecker@camara.leg.br;Exercício
+204406;526;PP;RS;4;526;5;3215-5526;dep.pedrowestphalen@camara.leg.br;Exercício
+204407;621;PSOL;RS;4;621;6;3215-5621;dep.fernandamelchionna@camara.leg.br;Exercício
+204408;784;PP;SE;3;784;;3215-5784;dep.gustinhoribeiro@camara.leg.br;Exercício
+204409;924;PSDB;RS;4;924;9;3215-5924;dep.danieltrzeciak@camara.leg.br;Exercício
+204410;842;UNIÃO;PR;4;842;8;3215-5842;dep.luisacanziani@camara.leg.br;Exercício
+204411;745;PL;PR;4;745;7;3215-5745;dep.filipebarros@camara.leg.br;Exercício
+204412;616;MDB;GO;4;616;6;3215-5616;dep.dr.zachariascalil@camara.leg.br;Exercício
+204416;354;PL;RS;4;354;3;3215-5354;dep.sanderson@camara.leg.br;Exercício
+204419;295;PODE;GO;3;295;;3215-5295;dep.glaustindafokus@camara.leg.br;Exercício
+204422;Ossesio Silva;REPUBLICANOS;PE;;;;;;Suplência
+204423;450;PL;PE;4;450;4;3215-5450;dep.andreferreira@camara.leg.br;Exercício
+204425;402;REPUBLICANOS;PE;4;402;4;3215-5402;dep.silviocostafilho@camara.leg.br;Exercício
+204426;870;PT;PE;3;870;;3215-5870;dep.carlosveras@camara.leg.br;Exercício
+204427;554;PRD;PE;4;554;5;3215-5554;dep.fernandorodolfo@camara.leg.br;Exercício
+204431;771;MDB;PI;3;771;;3215-5771;dep.marcosaureliosampaio@camara.leg.br;Exercício
+204433;Marcelo Calero;PSD;RJ;;;;;;Suplência
+204436;639;MDB;AL;4;639;6;3215-5639;dep.isnaldobulhoesjr@camara.leg.br;Exercício
+204441;682;PSD;RJ;3;682;;3215-5682;dep.otonidepaula@camara.leg.br;Exercício
+204444;405;PL;RJ;4;405;4;3215-5405;dep.heliolopes@camara.leg.br;Exercício
+204445;987;PT;RN;3;987;;3215-5987;dep.fernandomineiro@camara.leg.br;Exercício
+204448;Luiz Antonio Corrêa;PP;RJ;;;;;;Suplência
+204449;739;PODE;MT;4;739;7;3215-5739;dep.nelsonbarbudo@camara.leg.br;Exercício
+204450;877;PP;RJ;3;877;;3215-5877;dep.doutorluizinho@camara.leg.br;Exercício
+204453;748;PT;RN;4;748;7;3215-5748;dep.nataliabonavides@camara.leg.br;Exercício
+204455;504;NOVO;RJ;4;504;5;3215-5504;dep.luizlima@camara.leg.br;Exercício
+204456;856;MDB;RJ;4;856;8;3215-5856;dep.gutembergreis@camara.leg.br;Exercício
+204457;641;PSDB;RJ;4;641;6;3215-5641;dep.juninhodopneu@camara.leg.br;Exercício
+204459;550;REPUBLICANOS;RJ;4;550;5;3215-5550;dep.danieladowaguinho@camara.leg.br;Exercício
+204460;786;PL;RJ;3;786;;3215-5786;dep.carlosjordy@camara.leg.br;Exercício
+204462;446;PL;RJ;4;446;4;3215-5446;dep.christonietto@camara.leg.br;Exercício
+204464;193;PSOL;RJ;3;193;;3215-5193;dep.taliriapetrone@camara.leg.br;Exercício
+204472;335;PL;MT;4;335;3;3215-5335;dep.josemedeiros@camara.leg.br;Exercício
+204473;914;PL;RN;4;914;9;3215-5914;dep.generalgirao@camara.leg.br;Exercício
+204474;871;REPUBLICANOS;MT;3;871;;3215-5871;dep.juarezcosta@camara.leg.br;Exercício
+204476;Chiquinho Brazão;S.PART.;RJ;;;;;;Vacância
+204479;746;PL;RR;4;746;7;3215-5746;dep.nicoletti@camara.leg.br;Exercício
+204480;614;PT;MG;4;614;6;3215-5614;dep.rogeriocorreia@camara.leg.br;Exercício
+204481;705;PL;CE;4;705;7;3215-5705;dep.dr.jaziel@camara.leg.br;Exercício
+204482;456;REPUBLICANOS;MG;4;456;4;3215-5456;dep.euclydespettersen@camara.leg.br;Exercício
+204485;818;PL;SP;4;818;8;3215-5818;dep.luizcarlosmotta@camara.leg.br;Exercício
+204486;731;UNIÃO;CE;4;731;7;3215-5731;dep.maurobenevidesfilho@camara.leg.br;Exercício
+204488;634;PSD;CE;4;634;6;3215-5634;dep.celiostudart@camara.leg.br;Exercício
+204489;652;PSB;CE;4;652;6;3215-5652;dep.roberiomonteiro@camara.leg.br;Exercício
+204491;601;REPUBLICANOS;MG;4;601;6;3215-5601;dep.gilbertoabramo@camara.leg.br;Exercício
+204492;833;PT;MG;4;833;8;3215-5833;dep.pauloguedes@camara.leg.br;Exercício
+204494;633;PRD;MG;4;633;6;3215-5633;dep.fredcosta@camara.leg.br;Exercício
+204495;327;PT;PA;4;327;3;3215-5327;dep.airtonfaleiro@camara.leg.br;Exercício
+204496;236;PDT;PA;4;236;2;3215-5236;dep.celsosabino@camara.leg.br;Exercício
+204497;930;PSD;PA;4;930;9;3215-5930;dep.juniorferrari@camara.leg.br;Exercício
+204498;982;PODE;PA;3;982;;3215-5982;dep.olivalmarques@camara.leg.br;Exercício
+204501;256;PT;SP;4;256;2;3215-5256;dep.alencarsantana@camara.leg.br;Exercício
+204503;Alexandre Padilha;PT;SP;;;;;;Licença
+204504;533;PL;SP;4;533;5;3215-5533;dep.cezinhademadureira@camara.leg.br;Exercício
+204506;523;REPUBLICANOS;SP;4;523;5;3215-5523;dep.marcospereira@camara.leg.br;Exercício
+204507;Carla Zambelli;PL;SP;;;;;;Vacância
+204508;726;UNIÃO;MG;4;726;7;3215-5726;dep.igortimo@camara.leg.br;Exercício
+204511;235;PODE;SP;4;235;2;3215-5235;dep.davidsoares@camara.leg.br;Exercício
+204512;490;UNIÃO;MG;3;490;;3215-5490;dep.delegadomarcelofreitas@camara.leg.br;Exercício
+204514;Coronel Tadeu;PL;SP;;;;;;Suplência
+204515;687;REDE;MG;3;687;;3215-5687;dep.andrejanones@camara.leg.br;Exercício
+204517;525;PL;MG;4;525;5;3215-5525;dep.zevitor@camara.leg.br;Exercício
+204518;673;PL;MG;3;673;;3215-5673;dep.dr.frederico@camara.leg.br;Exercício
+204520;302;PL;MG;4;302;3;3215-5302;dep.junioamaral@camara.leg.br;Exercício
+204522;Marco Bertaiolli;PSD;SP;;;;;;Vacância
+204524;685;PP;MG;3;685;;3215-5685;dep.pinheirinho@camara.leg.br;Exercício
+204525;529;PL;SP;4;529;5;3215-5529;dep.rosanavalle@camara.leg.br;Exercício
+204526;719;PL;SP;4;719;7;3215-5719;dep.luizphilippedeorleansebraganca@camara.leg.br;Exercício
+204528;802;NOVO;SP;4;802;8;3215-5802;dep.adrianaventura@camara.leg.br;Exercício
+204531;750;PP;SP;4;750;7;3215-5750;dep.guilhermederrite@camara.leg.br;Exercício
+204533;948;PSB;CE;4;948;9;3215-5948;dep.idilvanalencar@camara.leg.br;Exercício
+204534;848;PSB;SP;4;848;8;3215-5848;dep.tabataamaral@camara.leg.br;Exercício
+204535;642;PSOL;SP;4;642;6;3215-5642;dep.samiabomfim@camara.leg.br;Exercício
+204536;744;MISSÃO;SP;4;744;7;3215-5744;dep.kimkataguiri@camara.leg.br;Exercício
+204539;510;MDB;MG;4;510;5;3215-5510;dep.herciliocoelhodiniz@camara.leg.br;Exercício
+204540;436;REPUBLICANOS;SP;4;436;4;3215-5436;dep.mariarosas@camara.leg.br;Exercício
+204541;936;PV;CE;4;936;9;3215-5936;dep.eduardobismarck@camara.leg.br;Exercício
+204549;708;PP;CE;4;708;7;3215-5708;dep.ajalbuquerque@camara.leg.br;Exercício
+204550;807;PSB;CE;4;807;8;3215-5807;dep.juniormano@camara.leg.br;Exercício
+204553;817;AVANTE;BA;4;817;8;3215-5817;dep.pastorsargentoisidorio@camara.leg.br;Exercício
+204557;770;PSD;AM;3;770;;3215-5770;dep.sidneyleite@camara.leg.br;Exercício
+204558;Marcelo Nilo;REPUBLICANOS;BA;;;;;dep.marcelonilo@camara.leg.br;Exercício
+204559;986;PT;BA;3;986;;3215-5986;dep.zeneto@camara.leg.br;Exercício
+204560;911;PSDB;BA;4;911;9;3215-5911;dep.adolfoviana@camara.leg.br;Exercício
+204563;715;PL;MA;4;715;7;3215-5715;dep.josimarmaranhaozinho@camara.leg.br;Exercício
+204566;537;PODE;MA;4;537;5;3215-5537;dep.marrecafilho@camara.leg.br;Exercício
+204567;226;PSD;BA;4;226;2;3215-5226;dep.raimundocosta@camara.leg.br;Exercício
+204570;660;PL;MA;4;660;6;3215-5660;dep.pastorgil@camara.leg.br;Exercício
+204571;541;REPUBLICANOS;BA;4;541;5;3215-5541;;Licença
+204572;946;PL;AM;4;946;9;3215-5946;dep.capitaoalbertoneto@camara.leg.br;Exercício
+204573;Otto Alencar Filho;PSD;BA;;;;;;Vacância
+204574;513;MDB;MA;4;513;5;3215-5513;dep.juniorlourenco@camara.leg.br;Exercício
+205476;444;PSD;BA;4;444;4;3215-5444;dep.charlesfernandes@camara.leg.br;Exercício
+205550;213;REPUBLICANOS;RJ;4;213;2;3215-5213;dep.jorgebraz@camara.leg.br;Exercício
+205865;Reinhold Stephanes;PL;PR;;;;;;Suplência
+206018;619;PSOL;MG;4;619;6;3215-5619;dep.celiaxakriaba@camara.leg.br;Exercício
+208297;Katia Dias;REPUBLICANOS;MG;;;;;;Suplência
+209189;728;PT;BA;4;728;7;3215-5728;dep.joseildoramos@camara.leg.br;Exercício
+209787;743;PL;MG;4;743;7;3215-5743;dep.nikolasferreira@camara.leg.br;Exercício
+210989;637;REPUBLICANOS;MG;4;637;6;3215-5637;dep.brunofarias@camara.leg.br;Exercício
+212625;Dr. Gonçalo;PODE;MA;;;;;;Suplência
+213274;Ricardo Silva;PSD;SP;;;;;;Vacância
+213762;656;PL;RN;4;656;6;3215-5656;dep.carladickson@camara.leg.br;Exercício
+214694;983;REPUBLICANOS;SC;3;983;;3215-5983;dep.jorgegoetten@camara.leg.br;Exercício
+215043;778;UNIÃO;MA;3;778;;3215-5778;dep.josivaldojp@camara.leg.br;Exercício
+217480;Jones Moura;PSD;RJ;;;;;;Suplência
+218086;Ely Santos;REPUBLICANOS;SP;;;;;;Suplência
+219585;Marco Brasil;PP;PR;;;;;;Suplência
+220008;Eliza Virgínia;PP;PB;;;;;;Suplência
+220526;650;PL;ES;4;650;6;3215-5650;dep.gilvandafederal@camara.leg.br;Exercício
+220527;252;PT;ES;4;252;2;3215-5252;dep.jackrocha@camara.leg.br;Exercício
+220528;845;PSB;ES;4;845;8;3215-5845;dep.dr.victorlinhalis@camara.leg.br;Exercício
+220529;916;PODE;ES;4;916;9;3215-5916;dep.gilsondaniel@camara.leg.br;Exercício
+220530;417;UNIÃO;ES;4;417;4;3215-5417;dep.messiasdonato@camara.leg.br;Exercício
+220531;Gilvan Maximo;REPUBLICANOS;DF;;;;;;Suplência
+220532;260;MDB;DF;4;260;2;3215-5260;dep.rafaelprudente@camara.leg.br;Exercício
+220533;293;PV;DF;3;293;;3215-5293;dep.prof.reginaldoveras@camara.leg.br;Exercício
+220534;825;REPUBLICANOS;DF;4;825;8;3215-5825;dep.fredlinhares@camara.leg.br;Exercício
+220536;782;UNIÃO;RR;3;782;;3215-5782;dep.zeharoldocathedral@camara.leg.br;Exercício
+220537;191;PSD;RR;3;191;;3215-5191;dep.helenalima@camara.leg.br;Exercício
+220538;675;REPUBLICANOS;RR;3;675;;3215-5675;dep.albuquerque@camara.leg.br;Exercício
+220539;435;UNIÃO;RR;4;435;4;3215-5435;dep.defensorsteliodener@camara.leg.br;Exercício
+220540;246;PODE;RR;4;246;2;3215-5246;dep.dudaramos@camara.leg.br;Exercício
+220542;941;MDB;TO;4;941;9;3215-5941;dep.alexandreguimaraes@camara.leg.br;Exercício
+220543;676;REPUBLICANOS;TO;3;676;;3215-5676;dep.ricardoayres@camara.leg.br;Exercício
+220544;540;PSDB;TO;4;540;5;3215-5540;dep.antonioandrade@camara.leg.br;Exercício
+220545;517;PL;TO;4;517;5;3215-5517;dep.filipemartins@camara.leg.br;Exercício
+220546;776;PL;MS;3;776;;3215-5776;dep.rodolfonogueira@camara.leg.br;Exercício
+220547;976;PL;MS;3;976;;3215-5976;dep.marcospollon@camara.leg.br;Exercício
+220548;860;PT;MS;4;860;8;3215-5860;dep.camilajara@camara.leg.br;Exercício
+220549;810;PP;RS;4;810;8;3215-5810;dep.anyortiz@camara.leg.br;Exercício
+220550;339;PL;RS;4;339;3;3215-5339;dep.mauriciomarcon@camara.leg.br;Exercício
+220551;538;REPUBLICANOS;RS;4;538;5;3215-5538;dep.francianebayer@camara.leg.br;Exercício
+220552;962;PL;RS;4;962;9;3215-5962;dep.zucco@camara.leg.br;Exercício
+220553;832;PT;RS;4;832;8;3215-5832;dep.denisepessoa@camara.leg.br;Exercício
+220554;452;PT;RS;4;452;4;3215-5452;dep.alexandrelindenmeyer@camara.leg.br;Exercício
+220555;901;PCdoB;RS;4;901;9;3215-5901;dep.daianasantos@camara.leg.br;Exercício
+220556;206;PT;SC;4;206;2;3215-5206;dep.anapaulalima@camara.leg.br;Exercício
+220557;677;PL;SC;3;677;;3215-5677;dep.danielareinehr@camara.leg.br;Exercício
+220558;921;PL;SC;4;921;9;3215-5921;dep.zetrovao@camara.leg.br;Exercício
+220559;448;PL;SC;4;448;4;3215-5448;dep.juliazanatta@camara.leg.br;Exercício
+220560;291;REPUBLICANOS;SE;3;291;;3215-5291;dep.thiagodejoaldo@camara.leg.br;Exercício
+220561;756;PSD;SE;4;756;7;3215-5756;dep.delegadakatarina@camara.leg.br;Exercício
+220563;878;REPUBLICANOS;SE;3;878;;3215-5878;dep.icarodevalmir@camara.leg.br;Exercício
+220564;493;UNIÃO;SE;3;493;;3215-5493;dep.yandramoura@camara.leg.br;Exercício
+220565;740;PT;GO;4;740;7;3215-5740;dep.delegadaadrianaaccorsi@camara.leg.br;Exercício
+220566;742;REPUBLICANOS;GO;4;742;7;3215-5742;dep.ledaborges@camara.leg.br;Exercício
+220567;725;PSDB;GO;4;725;7;3215-5725;dep.jefersonrodrigues@camara.leg.br;Exercício
+220568;737;PL;GO;4;737;7;3215-5737;dep.gustavogayer@camara.leg.br;Exercício
+220569;850;UNIÃO;GO;4;850;8;3215-5850;dep.silvyealves@camara.leg.br;Exercício
+220570;854;PSD;GO;4;854;8;3215-5854;dep.dr.ismaelalexandrino@camara.leg.br;Exercício
+220571;491;PSD;GO;3;491;;3215-5491;dep.danielagrobom@camara.leg.br;Exercício
+220572;875;REPUBLICANOS;GO;3;875;;3215-5875;dep.marussaboldrin@camara.leg.br;Exercício
+220573;733;PDT;AP;4;733;7;3215-5733;dep.dorinaldomalafaia@camara.leg.br;Exercício
+220574;350;PL;PB;4;350;3;3215-5350;dep.cabogilbertosilva@camara.leg.br;Exercício
+220575;Sonize Barbosa;PL;AP;;;;;;Suplência
+220576;543;PL;AL;4;543;5;3215-5543;dep.alfredogaspar@camara.leg.br;Exercício
+220577;Augusto Puppio;MDB;AP;;;;;;Suplência
+220578;645;PDT;AP;4;645;6;3215-5645;dep.josenildo@camara.leg.br;Exercício
+220579;Silvia Waiãpi;PL;AP;;;;;;Suplência
+220580;Professora Goreth;PDT;AP;;;;;;Suplência
+220581;409;PSD;AL;4;409;4;3215-5409;dep.lucianoamaral@camara.leg.br;Exercício
+220582;352;PP;AL;4;352;3;3215-5352;dep.danielbarbosa@camara.leg.br;Exercício
+220583;741;PP;AL;4;741;7;3215-5741;dep.delegadofabiocosta@camara.leg.br;Exercício
+220584;815;REPUBLICANOS;PB;4;815;8;3215-5815;dep.murilogaldino@camara.leg.br;Exercício
+220585;425;PSD;PB;4;425;4;3215-5425;dep.mersinholucena@camara.leg.br;Exercício
+220586;462;MDB;AL;4;462;4;3215-5462;dep.rafaelbrito@camara.leg.br;Exercício
+220587;Gerlen Diniz;PP;AC;;;;;;Vacância
+220588;827;REPUBLICANOS;AC;4;827;8;3215-5827;dep.robertoduarte@camara.leg.br;Exercício
+220589;292;SOLIDARIEDADE;AC;3;292;;3215-5292;dep.eduardovelloso@camara.leg.br;Exercício
+220590;231;UNIÃO;AC;4;231;2;3215-5231;dep.coronelulysses@camara.leg.br;Exercício
+220591;202;UNIÃO;AC;4;202;2;3215-5202;dep.meireserafim@camara.leg.br;Exercício
+220592;239;PP;AC;4;239;2;3215-5239;dep.zezinhobarbary@camara.leg.br;Exercício
+220593;Abilio Brunini;PL;MT;;;;;;Vacância
+220594;415;PL;MT;4;415;4;3215-5415;dep.coronelassis@camara.leg.br;Exercício
+220595;242;PL;MT;4;242;2;3215-5242;dep.coronelfernanda@camara.leg.br;Exercício
+220596;Amália Barros;PL;MT;;;;;;Vacância
+220597;437;UNIÃO;RO;4;437;4;3215-5437;dep.thiagoflores@camara.leg.br;Exercício
+220598;413;PSOL;RJ;4;413;4;3215-5413;dep.tarcisiomotta@camara.leg.br;Exercício
+220599;218;REPUBLICANOS;RJ;4;218;2;3215-5218;dep.marcelocrivella@camara.leg.br;Exercício
+220600;Lebrão;UNIÃO;RO;;;;;;Suplência
+220601;Washington Quaquá;PT;RJ;;;;;;Vacância
+220602;512;PT;RJ;4;512;5;3215-5512;dep.dimasgadelha@camara.leg.br;Exercício
+220603;950;PL;RJ;4;950;9;3215-5950;dep.danicunha@camara.leg.br;Exercício
+220604;611;PDT;RJ;4;611;6;3215-5611;dep.marcostavares@camara.leg.br;Exercício
+220605;804;PV;RJ;4;804;8;3215-5804;dep.bandeirademello@camara.leg.br;Exercício
+220606;348;PT;RJ;4;348;3;3215-5348;dep.reimont@camara.leg.br;Exercício
+220607;429;UNIÃO;RJ;4;429;4;3215-5429;dep.maxlemos@camara.leg.br;Exercício
+220608;618;PODE;RO;4;618;6;3215-5618;dep.cristianelopes@camara.leg.br;Exercício
+220609;508;UNIÃO;RO;4;508;5;3215-5508;dep.mauriciocarvalho@camara.leg.br;Exercício
+220610;813;PL;RO;4;813;8;3215-5813;dep.dr.fernandomaximo@camara.leg.br;Exercício
+220611;919;PL;RJ;4;919;9;3215-5919;dep.generalpazuello@camara.leg.br;Exercício
+220612;821;PP;RJ;4;821;8;3215-5821;dep.bebeto@camara.leg.br;Exercício
+220613;316;PL;RJ;4;316;3;3215-5316;dep.robertomonteiropai@camara.leg.br;Exercício
+220614;975;PSD;RJ;3;975;;3215-5975;dep.dr.danielsoranz@camara.leg.br;Exercício
+220615;882;PSOL;RJ;3;882;;3215-5882;dep.pastorhenriquevieira@camara.leg.br;Exercício
+220616;329;PSDB;RJ;4;329;3;3215-5329;dep.lucianovieira@camara.leg.br;Exercício
+220617;496;PSDB;RJ;3;496;;3215-5496;dep.murillogouvea@camara.leg.br;Exercício
+220618;527;PODE;RJ;4;527;5;3215-5527;dep.sargentoportugal@camara.leg.br;Exercício
+220619;Delegado Ramagem;PL;RJ;;;;;;Vacância
+220620;844;PL;MG;4;844;8;3215-5844;dep.rosangelareis@camara.leg.br;Exercício
+220621;494;PL;RN;3;494;;3215-5494;dep.sargentogoncalves@camara.leg.br;Exercício
+220622;943;PODE;MG;4;943;9;3215-5943;dep.nelyaquino@camara.leg.br;Exercício
+220623;840;PSOL;MG;4;840;8;3215-5840;dep.dudasalabert@camara.leg.br;Exercício
+220624;706;PP;RN;4;706;7;3215-5706;dep.robinsonfaria@camara.leg.br;Exercício
+220625;606;PL;MG;4;606;6;3215-5606;dep.delegadaione@camara.leg.br;Exercício
+220626;806;UNIÃO;MG;4;806;8;3215-5806;dep.rafaelsimoes@camara.leg.br;Exercício
+220627;Paulinho Freire;UNIÃO;RN;;;;;;Vacância
+220628;539;PL;MG;4;539;5;3215-5539;dep.mauriciodovolei@camara.leg.br;Exercício
+220629;233;PT;MG;4;233;2;3215-5233;dep.dandara@camara.leg.br;Exercício
+220630;323;PP;MG;4;323;3;3215-5323;dep.pedroaihara@camara.leg.br;Exercício
+220631;627;UNIÃO;MG;4;627;6;3215-5627;dep.samuelviana@camara.leg.br;Exercício
+220632;234;PT;MG;4;234;2;3215-5234;dep.anapimentel@camara.leg.br;Exercício
+220633;458;NOVO;SP;4;458;4;3215-5458;dep.ricardosalles@camara.leg.br;Exercício
+220634;Marcelo Lima;PSB;SP;;;;;;Vacância
+220635;201;PODE;SP;4;201;2;3215-5201;dep.brunoganem@camara.leg.br;Exercício
+220636;Luiz Marinho;PT;SP;;;;;;Licença
+220637;979;REDE;SP;3;979;;3215-5979;dep.marinasilva@camara.leg.br;Exercício
+220638;683;PODE;SP;3;683;;3215-5683;dep.antoniocarlosrodrigues@camara.leg.br;Exercício
+220639;Guilherme Boulos;PSOL;SP;;;;;;Licença
+220640;411;PT;SP;4;411;4;3215-5411;dep.julianacardoso@camara.leg.br;Exercício
+220641;939;PODE;SP;4;939;9;3215-5939;dep.rodrigogambale@camara.leg.br;Exercício
+220642;933;PODE;SP;4;933;9;3215-5933;dep.delegadobrunolima@camara.leg.br;Exercício
+220643;935;PSOL;SP;4;935;9;3215-5935;dep.soniaguajajara@camara.leg.br;Exercício
+220644;434;PL;SP;4;434;4;3215-5434;dep.rosangelamoro@camara.leg.br;Exercício
+220645;636;PSOL;SP;4;636;6;3215-5636;dep.erikahilton@camara.leg.br;Exercício
+220646;978;PODE;SP;3;978;;3215-5978;dep.felipebecari@camara.leg.br;Exercício
+220647;712;PP;SP;4;712;7;3215-5712;dep.mauricioneves@camara.leg.br;Exercício
+220648;609;PODE;SP;4;609;6;3215-5609;dep.marangoni@camara.leg.br;Exercício
+220649;831;UNIÃO;SP;4;831;8;3215-5831;dep.delegadodacunha@camara.leg.br;Exercício
+220650;937;PSD;SP;4;937;9;3215-5937;dep.pauloalexandrebarbosa@camara.leg.br;Exercício
+220651;834;PP;SP;4;834;8;3215-5834;dep.simonemarquetto@camara.leg.br;Exercício
+220652;192;PODE;SP;3;192;;3215-5192;dep.delegadopalumbo@camara.leg.br;Exercício
+220653;294;MDB;SP;3;294;;3215-5294;dep.fabioteruel@camara.leg.br;Exercício
+220654;509;PL;SP;4;509;5;3215-5509;dep.delegadopaulobilynskyj@camara.leg.br;Exercício
+220655;826;PL;SP;4;826;8;3215-5826;dep.mariofrias@camara.leg.br;Exercício
+220656;209;PSD;CE;4;209;2;3215-5209;dep.fernandapessoa@camara.leg.br;Exercício
+220657;981;PL;CE;3;981;;3215-5981;dep.andrefernandes@camara.leg.br;Exercício
+220658;497;PSD;CE;3;497;;3215-5497;dep.luizgastao@camara.leg.br;Exercício
+220659;Dayany Bittencourt;UNIÃO;CE;;;;;;Suplência
+220660;545;MDB;CE;4;545;5;3215-5545;dep.yurybruno@camara.leg.br;Exercício
+220661;244;PL;CE;4;244;2;3215-5244;dep.matheusnoronha@camara.leg.br;Exercício
+220662;315;PSB;PE;4;315;3;3215-5315;dep.lucasramos@camara.leg.br;Exercício
+220663;311;PSB;PE;4;311;3;3215-5311;dep.eribertomedeiros@camara.leg.br;Exercício
+220664;430;PSD;PE;4;430;4;3215-5430;dep.guilhermeuchoa@camara.leg.br;Exercício
+220665;506;PP;PE;4;506;5;3215-5506;dep.clarissatercio@camara.leg.br;Exercício
+220666;885;PL;PE;3;885;;3215-5885;dep.coronelmeira@camara.leg.br;Exercício
+220667;846;PSB;PE;4;846;8;3215-5846;dep.pedrocampos@camara.leg.br;Exercício
+220668;654;PSB;PE;4;654;6;3215-5654;dep.mariaarraes@camara.leg.br;Exercício
+220669;626;PP;PE;4;626;6;3215-5626;dep.luladafonte@camara.leg.br;Exercício
+220670;828;MDB;PE;4;828;8;3215-5828;dep.izaarruda@camara.leg.br;Exercício
+220671;723;PT;PA;4;723;7;3215-5723;dep.dilvandafaro@camara.leg.br;Exercício
+220672;625;UNIÃO;PA;4;625;6;3215-5625;dep.hendersonpinto@camara.leg.br;Exercício
+220673;775;PL;PA;3;775;;3215-5775;dep.delegadocaveira@camara.leg.br;Exercício
+220674;432;PODE;PA;4;432;4;3215-5432;dep.dra.alessandrahaber@camara.leg.br;Exercício
+220675;460;MDB;PA;4;460;4;3215-5460;dep.antoniodoido@camara.leg.br;Exercício
+220676;408;PSB;PA;4;408;4;3215-5408;dep.andreiasiqueira@camara.leg.br;Exercício
+220677;707;MDB;PA;4;707;7;3215-5707;dep.kenistonbraga@camara.leg.br;Exercício
+220681;515;PODE;MA;4;515;5;3215-5515;dep.fabiomacedo@camara.leg.br;Exercício
+220682;952;PT;PR;4;952;9;3215-5952;dep.tadeuveneri@camara.leg.br;Exercício
+220683;521;PSDB;PR;4;521;5;3215-5521;dep.betoricha@camara.leg.br;Exercício
+220684;942;PP;PR;4;942;9;3215-5942;dep.tiaomedeiros@camara.leg.br;Exercício
+220685;612;UNIÃO;PR;4;612;6;3215-5612;dep.paulolitro@camara.leg.br;Exercício
+220686;344;AVANTE;MA;4;344;3;3215-5344;dep.duartejr@camara.leg.br;Exercício
+220687;643;SOLIDARIEDADE;MA;4;643;6;3215-5643;dep.marciohonaiser@camara.leg.br;Exercício
+220688;909;PT;PI;4;909;9;3215-5909;dep.dr.francisco@camara.leg.br;Exercício
+220689;714;PL;MA;4;714;7;3215-5714;dep.detinha@camara.leg.br;Exercício
+220690;977;PL;BA;3;977;;3215-5977;dep.capitaoalden@camara.leg.br;Exercício
+220691;754;REPUBLICANOS;BA;4;754;7;3215-5754;dep.diegocoronel@camara.leg.br;Exercício
+220692;520;UNIÃO;BA;4;520;5;3215-5520;dep.dalbarreto@camara.leg.br;Exercício
+220693;670;PL;BA;3;670;;3215-5670;dep.robertaroma@camara.leg.br;Exercício
+220694;805;MDB;BA;4;805;8;3215-5805;dep.ricardomaia@camara.leg.br;Exercício
+220695;338;REPUBLICANOS;BA;4;338;3;3215-5338;dep.rogeriasantos@camara.leg.br;Exercício
+220696;224;PT;BA;4;224;2;3215-5224;dep.ivoneidecaetano@camara.leg.br;Exercício
+220697;519;REPUBLICANOS;PI;4;519;5;3215-5519;dep.jadyelalencar@camara.leg.br;Exercício
+220698;635;PSD;PR;4;635;6;3215-5635;dep.betopreto@camara.leg.br;Exercício
+220699;803;MDB;PI;4;803;8;3215-5803;dep.castroneto@camara.leg.br;Exercício
+220700;440;PT;PI;4;440;4;3215-5440;dep.florentinoneto@camara.leg.br;Exercício
+220701;505;UNIÃO;PR;4;505;5;3215-5505;dep.delegadomatheuslaiola@camara.leg.br;Exercício
+220702;392;UNIÃO;PR;3;392;;3215-5392;dep.geraldomendes@camara.leg.br;Exercício
+220703;262;AVANTE;BA;4;262;2;3215-5262;dep.netocarletto@camara.leg.br;Exercício
+220704;623;PT;PR;4;623;6;3215-5623;dep.caroldartora@camara.leg.br;Exercício
+220705;Deltan Dallagnol;PODE;PR;;;;;;Vacância
+220706;923;PP;PR;4;923;9;3215-5923;dep.padovani@camara.leg.br;Exercício
+220707;862;PP;MA;4;862;8;3215-5862;dep.amandagentil@camara.leg.br;Exercício
+220708;732;PSD;BA;4;732;7;3215-5732;dep.gabrielnunes@camara.leg.br;Exercício
+220712;777;UNIÃO;AM;3;777;;3215-5777;dep.faustosantosjr@camara.leg.br;Exercício
+220713;607;MDB;AM;4;607;6;3215-5607;dep.saullovianna@camara.leg.br;Exercício
+220714;531;MDB;AM;4;531;5;3215-5531;dep.adailfilho@camara.leg.br;Exercício
+220715;760;REPUBLICANOS;AM;4;760;7;3215-5760;dep.amommandel@camara.leg.br;Exercício
+221148;956;PT;SP;4;956;9;3215-5956;dep.alfredinho@camara.leg.br;Exercício
+221328;603;PL;SP;4;603;6;3215-5603;dep.adilsonbarroso@camara.leg.br;Exercício
+221329;507;PSDB;RJ;4;507;5;3215-5507;dep.ricardoabrao@camara.leg.br;Exercício
+221338;617;PSOL;SP;4;617;6;3215-5617;dep.professoralucienecavalcante@camara.leg.br;Exercício
+221339;Dr. Benjamim;UNIÃO;MA;;;;;;Vacância
+221378;Reginete Bispo;PT;RS;;;;;;Suplência
+222142;Coronel Telhada;PP;SP;;;;;;Suplência
+222429;Luis Carlos Gomes;REPUBLICANOS;RJ;;;;;;Suplência
+222565;Soldado Noelio;UNIÃO;CE;;;;;;Suplência
+223128;Rodrigo Estacho;PSD;PR;;;;;;Suplência
+223398;Ulisses Guimarães;MDB;MG;;;;;;Suplência
+224117;535;UNIÃO;RR;4;535;5;3215-5535;dep.gabrielmota@camara.leg.br;Exercício
+224333;303;PT;PR;4;303;3;3215-5303;dep.welter@camara.leg.br;Exercício
+225386;Renan Ferreirinha;PSD;RJ;;;;;;Suplência
+225727;Flavinha;MDB;MT;;;;;;Suplência
+225730;Enfermeira Ana Paula;PODE;CE;;;;;;Suplência
+225846;629;PL;PR;4;629;6;3215-5629;dep.itamarpaim@camara.leg.br;Exercício
+226075;711;PL;CE;4;711;7;3215-5711;dep.priscilacosta@camara.leg.br;Exercício
+226179;Gisela Simona;UNIÃO;MT;;;;;;Suplência
+226410;Márcio Correa;MDB;GO;;;;;;Suplência
+226553;Eliane Braz;PSD;CE;;;;;;Suplência
+226708;Allan Garcês;PP;MA;;;;;;Suplência
+226837;820;PSD;SP;4;820;8;3215-5820;dep.saulopedroso@camara.leg.br;Exercício
+227275;Mariana Carvalho;REPUBLICANOS;MA;;;;;;Suplência
+227310;Silvio Antonio;PL;MA;;;;;;Suplência
+227323;Luciano Galego;PL;MA;;;;;;Suplência
+227324;Henrique Júnior;PL;MA;;;;;;Suplência
+227370;Felipe Saliba;PRD;MG;;;;;;Suplência
+227401;Dr Fabio Rueda;UNIÃO;AC;;;;;;Suplência
+227433;Douglas Viegas;UNIÃO;SP;;;;;;Suplência
+227660;Nitinho;PSD;SE;;;;;;Suplência
+227800;Duarte Gonçalves Jr;REPUBLICANOS;MG;;;;;;Suplência
+227991;401;PL;RJ;4;401;4;3215-5401;dep.drflavio@camara.leg.br;Exercício
+228042;Naumi Amorim;PSD;CE;;;;;;Suplência
+228272;Délio Pinheiro;PDT;MG;;;;;;Suplência
+228616;Dr. Remy Soares;PP;MA;;;;;;Suplência
+228797;Júlio Oliveira;PP;TO;;;;;;Suplência
+228837;Juliana Kolankiewicz;MDB;MT;;;;;;Suplência
+228941;Daniel José;PODE;SP;;;;;;Suplência
+229069;Capitão Samuel;PP;SE;;;;;;Suplência
+229082;Lucyana Genésio;PDT;MA;;;;;;Suplência
+229106;Carla Ayres;PT;SC;;;;;;Suplência
+229112;Pedro Jr;PL;TO;;;;;;Suplência
+229225;Missionária Michele Collins;PP;PE;;;;;;Suplência
+229259;Pedro Tourinho;PT;SP;;;;;;Suplência
+229333;Gláucia Santiago;PL;MG;;;;;;Suplência
+229432;Luiz Fernando Vampiro;MDB;SC;;;;;;Suplência
+229585;Elisangela Araujo;PT;BA;;;;;;Suplência
+229939;Newton Bonin;UNIÃO;PR;;;;;;Suplência
+230088;Dra. Mayra Pinheiro;PL;CE;;;;;;Suplência
+230177;Tadeu Oliveira;PL;CE;;;;;;Suplência
+230762;Pastor Claudio Mariano;UNIÃO;PA;;;;;;Suplência
+230764;Ivan Junior;UNIÃO;MA;;;;;;Suplência
+230765;313;PCdoB;RJ;4;313;3;3215-5313;dep.enfermeirarejane@camara.leg.br;Exercício
+230767;648;PL;MT;4;648;6;3215-5648;dep.rodrigodazaeli@camara.leg.br;Exercício
+230768;301;PP;AC;4;301;3;3215-5301;dep.zeadriano@camara.leg.br;Exercício
+230957;391;MDB;SP;3;391;;3215-5391;dep.joaocury@camara.leg.br;Exercício
+231911;Lenir de Assis;PT;PR;;;;;;Suplência
+233218;Nelinho Freitas;MDB;CE;;;;;;Suplência
+233592;503;PT;AP;4;503;5;3215-5503;dep.paulolemos@camara.leg.br;Exercício
+233594;333;PODE;RO;4;333;3;3215-5333;dep.rafaelfera@camara.leg.br;Exercício
+233598;Samuel Santos;PODE;GO;;;;;;Suplência
+234253;Lucas Abrahao;REDE;AP;;;;;;Suplência
+234310;Ricardo Galvão;REDE;SP;;;;;;Suplência
+234388;Fabiano Cazeca;PRD;MG;;;;;;Suplência
+234406;Elmano Férrer;PP;PI;;;;;;Suplência
+234673;Vanderlan Alves;SOLIDARIEDADE;CE;;;;;;Suplência
+234788;Heloísa Helena;REDE;RJ;;;;;;Suplência
+234840;Cristiano Furlan;REDE;AP;;;;;;Suplência
+235088;Ribeiro Neto;SOLIDARIEDADE;MA;;;;;;Suplência
+235620;Ilacir Bicalho;REPUBLICANOS;MG;;;;;;Suplência
+235712;Vavá;AVANTE;MG;;;;;;Suplência
+235776;Sérgio Turra;PP;RS;;;;;;Suplência
+235800;Jorge Araújo;PP;BA;;;;;;Suplência
+235869;João Carlos;REPUBLICANOS;AM;;;;;;Suplência
+236284;Glaycon Franco;PSDB;MG;;;;;;Vacância
+236375;Marcos Braz;PSDB;RJ;;;;;;Suplência
+236423;Valdir Trindade;REPUBLICANOS;PB;;;;;;Suplência
+236518;Santin Roveda;UNIÃO;PR;;;;;;Suplência
+62881;219;PP;CE;4;219;2;3215-5219;dep.daniloforte@camara.leg.br;Exercício
+66385;729;PP;PI;4;729;7;3215-5729;dep.julioarcoverde@camara.leg.br;Exercício
+66828;562;UNIÃO;SP;4;562;5;3215-5562;dep.faustopinato@camara.leg.br;Exercício
+68720;Fábio Henrique;UNIÃO;SE;;;;;;Suplência
+69871;783;PV;BA;3;783;;3215-5783;dep.bacelar@camara.leg.br;Exercício
+72442;318;PSB;PE;4;318;3;3215-5318;dep.felipecarreras@camara.leg.br;Exercício
+73433;4;PT;SP;x;4;;3215-5966;dep.arlindochinaglia@camara.leg.br;Exercício
+73441;960;REPUBLICANOS;SP;4;960;9;3215-5960;dep.celsorussomanno@camara.leg.br;Exercício
+73486;704;PDT;RS;4;704;7;3215-5704;dep.pompeodemattos@camara.leg.br;Exercício
+73531;Ivan Valente;PSOL;SP;;;;;;Suplência
+73579;816;PL;DF;4;816;8;3215-5816;dep.albertofraga@camara.leg.br;Exercício
+73604;819;PT;SP;4;819;8;3215-5819;dep.ruifalcao@camara.leg.br;Exercício
+73692;927;PL;RS;4;927;9;3215-5927;dep.osmarterra@camara.leg.br;Exercício
+73701;330;PT;RJ;4;330;3;3215-5330;dep.beneditadasilva@camara.leg.br;Exercício
+73768;322;PP;PR;4;322;3;3215-5322;dep.dilceusperafico@camara.leg.br;Exercício
+73778;421;PODE;PR;4;421;4;3215-5421;dep.luizcarloshauly@camara.leg.br;Exercício
+73788;412;PP;PR;4;412;4;3215-5412;dep.ricardobarros@camara.leg.br;Exercício
+73801;915;PCdoB;PE;4;915;9;3215-5915;dep.renildocalheiros@camara.leg.br;Exercício
+73806;Roseana Sarney;MDB;MA;;;;;;Licença
+73808;638;PSD;BA;4;638;6;3215-5638;dep.sergiobrito@camara.leg.br;Exercício
+74041;442;PT;PB;4;442;4;3215-5442;dep.luizcouto@camara.leg.br;Exercício
+74043;514;PSD;PB;4;514;5;3215-5514;dep.wellingtonroberto@camara.leg.br;Exercício
+74044;534;REPUBLICANOS;PB;4;534;5;3215-5534;dep.wilsonsantiago@camara.leg.br;Exercício
+74052;Bosco Costa;PL;SE;;;;;;Suplência
+74057;420;PCdoB;BA;4;420;4;3215-5420;dep.aliceportugal@camara.leg.br;Exercício
+74060;317;PCdoB;BA;4;317;3;3215-5317;dep.danielalmeida@camara.leg.br;Exercício
+74065;Fatima Pelaes;REPUBLICANOS;AP;;;;;;Suplência
+74075;216;MDB;PA;4;216;2;3215-5216;dep.elcionebarbalho@camara.leg.br;Exercício
+74079;752;MDB;PA;4;752;7;3215-5752;dep.josepriante@camara.leg.br;Exercício
+74084;787;PSD;PA;3;787;;3215-5787;dep.raimundosantos@camara.leg.br;Exercício
+74090;730;PSD;AM;4;730;7;3215-5730;dep.atilalins@camara.leg.br;Exercício
+74095;Pauderney Avelino;UNIÃO;AM;;;;;;Suplência
+74140;José Carlos Araujo;PDT;BA;;;;;;Suplência
+74141;Josias Gomes;PT;BA;;;;;;Vacância
+74156;922;PT;MG;4;922;9;3215-5922;dep.leonardomonteiro@camara.leg.br;Exercício
+74158;211;PDT;MG;4;211;2;3215-5211;dep.marioheringer@camara.leg.br;Exercício
+74159;Odair Cunha;PT;MG;;;;;;Vacância
+74160;720;PT;MG;4;720;7;3215-5720;dep.patrusananias@camara.leg.br;Exercício
+74161;426;PT;MG;4;426;4;3215-5426;dep.reginaldolopes@camara.leg.br;Exercício
+74171;970;PSOL;RJ;3;970;;3215-5970;dep.chicoalencar@camara.leg.br;Exercício
+74253;428;PP;RJ;4;428;4;3215-5428;dep.juliolopes@camara.leg.br;Exercício
+74262;207;PSD;SP;4;207;2;3215-5207;dep.carlossampaio@camara.leg.br;Exercício
+74270;836;PODE;SP;4;836;8;3215-5836;dep.gilbertonascimento@camara.leg.br;Exercício
+74273;346;PL;SP;4;346;3;3215-5346;dep.jeffersoncampos@camara.leg.br;Exercício
+74283;Vicentinho;PT;SP;;;;;;Suplência
+74295;306;PCdoB;CE;4;306;3;3215-5306;dep.inacioarruda@camara.leg.br;Exercício
+74299;Leônidas Cristino;PDT;CE;;;;;;Suplência
+74317;944;PSD;PI;4;944;9;3215-5944;dep.juliocesar@camara.leg.br;Exercício
+74356;532;REPUBLICANOS;AM;4;532;5;3215-5532;dep.silascamara@camara.leg.br;Exercício
+74371;501;PT;GO;4;501;5;3215-5501;dep.rubensotoni@camara.leg.br;Exercício
+74374;304;UNIÃO;MS;4;304;3;3215-5304;dep.geraldoresende@camara.leg.br;Exercício
+74376;838;PT;MS;4;838;8;3215-5838;dep.vanderloubet@camara.leg.br;Exercício
+74383;Giacobo;PSD;PR;;;;;;Licença
+74398;312;PT;RS;4;312;3;3215-5312;dep.mariadorosario@camara.leg.br;Exercício
+74400;552;PT;RS;4;552;5;3215-5552;dep.paulopimenta@camara.leg.br;Exercício
+74428;516;PL;PE;4;516;5;3215-5516;dep.mendoncafilho@camara.leg.br;Exercício
+74454;5;MDB;CE;x;5;;3215-5965;dep.euniciooliveira@camara.leg.br;Exercício
+74467;938;UNIÃO;PB;4;938;9;3215-5938;dep.damiaofeliciano@camara.leg.br;Exercício
+74478;215;MDB;PE;4;215;2;3215-5215;dep.lucianobivar@camara.leg.br;Exercício
+74537;630;PP;BA;4;630;6;3215-5630;dep.claudiocajado@camara.leg.br;Exercício
+74550;320;PP;BA;4;320;3;3215-5320;dep.joaoleao@camara.leg.br;Exercício
+74554;908;UNIÃO;BA;4;908;9;3215-5908;dep.joserocha@camara.leg.br;Exercício
+74574;903;PSD;BA;4;903;9;3215-5903;dep.paulomagalhaes@camara.leg.br;Exercício
+74581;394;PT;MG;3;394;;3215-5394;dep.gilmarmachado@camara.leg.br;Exercício
+74585;615;PL;MG;4;615;6;3215-5615;dep.lincolnportela@camara.leg.br;Exercício
+74646;20;PSDB;MG;x;20;;3215-5964;dep.aecioneves@camara.leg.br;Exercício
+74696;Alberto Mourão;MDB;SP;;;;;;Vacância
+74784;620;PSOL;SP;4;620;6;3215-5620;dep.luizaerundina@camara.leg.br;Exercício
+74848;622;PCdoB;RJ;4;622;6;3215-5622;dep.jandirafeghali@camara.leg.br;Exercício
+74856;210;PSD;RJ;4;210;2;3215-5210;dep.lauracarneiro@camara.leg.br;Exercício
+74858;227;PT;RJ;4;227;2;3215-5227;dep.lindberghfarias@camara.leg.br;Exercício
+77003;Sergio Santos Rodrigues;PODE;MG;;;;;;Suplência
+80815;646;REPUBLICANOS;BA;4;646;6;3215-5646;dep.leoprates@camara.leg.br;Exercício
+81055;195;PCdoB;MA;3;195;;3215-5195;dep.marciojerry@camara.leg.br;Exercício
+88256;492;PV;PE;3;492;;3215-5492;dep.clodoaldomagalhaes@camara.leg.br;Exercício
+89536;Prof. Paulo Fernando;REPUBLICANOS;DF;;;;;;Suplência
+91228;225;AVANTE;PE;4;225;2;3215-5225;dep.waldemaroliveira@camara.leg.br;Exercício
+92102;406;UNIÃO;BA;4;406;4;3215-5406;dep.leurlomantojunior@camara.leg.br;Exercício
+92346;Eduardo Bolsonaro;PL;SP;;;;;;Vacância
+92699;243;PSD;PE;4;243;2;3215-5243;dep.fernandomonteiro@camara.leg.br;Exercício
+92776;341;PSD;MG;4;341;3;3215-5341;dep.stefanoaguiar@camara.leg.br;Exercício
+98057;208;PL;MG;4;208;2;3215-5208;dep.lafayettedeandrada@camara.leg.br;Exercício
+98148;358;MDB;SC;4;358;3;3215-5358;dep.cobalchini@camara.leg.br;Exercício
+98615;325;PL;SC;4;325;3;3215-5325;dep.ismael@camara.leg.br;Exercício
