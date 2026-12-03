@@ -93,3 +93,43 @@ python -m scripts.importar_dados
 uvicorn app.main:app --reload
 ```
 Documentação interativa (Swagger): `http://127.0.0.1:8000/docs`
+
+## Rotas da API (GET)
+
+### Sistema (`app/main.py`)
+| Rota | O que faz |
+| :--- | :--- |
+| `GET /` | Retorna informações gerais da API e atalhos para as rotas principais. |
+| `GET /health` | Testa a conexão com o MongoDB e mostra a contagem de documentos das 5 coleções. |
+
+### Deputados (`app/routers/deputados.py`)
+| Rota | O que faz |
+| :--- | :--- |
+| `GET /deputados` | Lista deputados com paginação e filtros (nome, UF, sexo, partido, legislatura). |
+| `GET /deputados/comparar` | Compara múltiplos deputados no ano (gastos, ticket médio, ocupações e frentes em comum). |
+| `GET /deputados/{id_deputado}` | Retorna o perfil completo do deputado cruzando gabinete, ocupações, frentes e despesas (`$lookup`). |
+| `GET /deputados/{id_deputado}/gabinete` | Retorna os dados do gabinete atual do deputado. |
+| `GET /deputados/{id_deputado}/ocupacoes` | Lista o histórico profissional do deputado. |
+| `GET /deputados/{id_deputado}/despesas` | Lista as notas fiscais da cota parlamentar do deputado (paginada e filtrável). |
+| `GET /deputados/{id_deputado}/frentes` | Lista as frentes parlamentares das quais o deputado participa. |
+
+### Coleções Secundárias (`gabinetes.py`, `ocupacoes.py`, `despesas.py`, `frentes.py`)
+| Rota | O que faz |
+| :--- | :--- |
+| `GET /gabinetes` | Lista gabinetes com filtros por partido, UF, prédio, andar e situação. |
+| `GET /ocupacoes` | Busca ocupações profissionais dos deputados por cargo/título, entidade ou UF. |
+| `GET /despesas` | Filtra notas fiscais em toda a base por fornecedor, CNPJ/CPF, categoria, valor ou data. |
+| `GET /frentes` | Lista frentes parlamentares por título ou legislatura. |
+| `GET /frentes/{id_frente}` | Detalha uma frente e traz a lista completa de deputados membros (`$lookup` N:N). |
+
+### Estatísticas (`app/routers/estatisticas.py`)
+| Rota | O que faz |
+| :--- | :--- |
+| `GET /estatisticas/deputados-por-uf` | Conta o total de deputados por estado de nascimento. |
+| `GET /estatisticas/ranking-despesas` | Ranqueia os deputados com maior gasto na cota parlamentar no ano. |
+| `GET /estatisticas/despesas-por-partido` | Consolida gasto total, notas e média por deputado em cada partido. |
+| `GET /estatisticas/top-fornecedores` | Lista os fornecedores que mais receberam recursos da cota parlamentar. |
+| `GET /estatisticas/despesas-por-mes` | Mostra a evolução mensal dos gastos brutos e líquidos no ano. |
+| `GET /estatisticas/redes-sociais` | Contabiliza a quantidade de perfis cadastrados por rede social (`$unwind`). |
+| `GET /estatisticas/bancadas-por-genero` | Mostra a distribuição de gênero por partido na legislatura atual. |
+| `GET /estatisticas/frentes-mais-numerosas` | Ranqueia as frentes parlamentares com maior número de integrantes. |
