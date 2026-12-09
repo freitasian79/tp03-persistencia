@@ -1,5 +1,7 @@
 from pydantic import BaseModel, ConfigDict, Field
 
+from datetime import datetime
+
 
 class MongoSchema(BaseModel):
     id: str = Field(alias="_id")
@@ -33,7 +35,7 @@ class OcupacaoOut(MongoSchema):
     entidadePais: str | None = None
     anoInicio: int | None = None
     anoFim: int | None = None
-    tipoAtividade: str | None = None
+
 
 
 
@@ -46,7 +48,7 @@ class DespesaOut(MongoSchema):
     cnpjCpfFornecedor: str | None = None
     valorDocumento: float
     valorLiquido: float
-    dataDocumento: str | None = None
+    dataDocumento: datetime | None = None
     urlDocumento: str | None = None
 
 
@@ -74,8 +76,8 @@ class DeputadoOut(MongoSchema):
     siglaSexo: str | None = None
     urlRedeSocial: list[str] = Field(default_factory=list)
     urlWebsite: str | None = None
-    dataNascimento: str | None = None
-    dataFalecimento: str | None = None
+    dataNascimento: datetime | None = None
+    dataFalecimento: datetime | None = None
     ufNascimento: str | None = None
     municipioNascimento: str | None = None
 
@@ -129,7 +131,7 @@ class DeputadoComparativoOut(BaseModel):
     nome: str
     ufNascimento: str | None = None
     siglaSexo: str | None = None
-    dataNascimento: str | None = None
+    dataNascimento: datetime | None = None
     partido_atual: str | None = None
     uf_representacao: str | None = None
     situacao: str | None = None
