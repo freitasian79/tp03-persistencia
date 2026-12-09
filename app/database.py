@@ -33,6 +33,7 @@ def criar_indices(db: Database) -> None:
         "despesas": [
             [("id_deputado", ASCENDING), ("ano", ASCENDING), ("mes", ASCENDING)],
             [("tipoDespesa", ASCENDING)],
+            [("dataDocumeto", ASCENDING)],
         ],
         "frentes": [
             [("id_frente", ASCENDING)],
