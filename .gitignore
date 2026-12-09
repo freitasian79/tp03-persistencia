@@ -1,0 +1,15 @@
+# Ambientes virtuais
+venv/
+.venv/
+
+# Variaveis de ambiente (use .env.example como modelo)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/
