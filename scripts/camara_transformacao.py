@@ -1,7 +1,7 @@
-"""Funções de limpeza e transformação dos CSVs da Câmara dos Deputados."""
 import math
 import hashlib
 import re
+from datetime import datetime
 
 AUSENTES = {"", "NA", "N/A", "NULL", "NONE", "#NULO#", "-1", "-3"}
 
@@ -55,7 +55,7 @@ def inteiro(valor: str | None) -> int | None:
         return None
     try:
         return int(float(limpo))
-    except ValueError, OverflowError:
+    except (ValueError, OverflowError):
         return None
 
 
@@ -85,6 +85,17 @@ def data_iso(valor: str | None) -> str | None:
         return f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
     return None
 
+def data_bson(valor: str | None) -> datetime | None:
+    iso = data_iso(valor)
+
+    if iso is None:
+        return None
+
+    try: 
+        return datetime.strftime(iso, "%Y-%m-%d")
+
+    except ValueError:
+        return None
 
 def extrair_id_uri(uri: str | None) -> str | None:
     limpo = texto(uri)
@@ -125,8 +136,8 @@ def transformar_deputado(linha: dict) -> dict:
         "siglaSexo": texto(campo(linha, "siglaSexo")),
         "urlRedeSocial": transformar_redes_sociais(campo(linha, "urlRedeSocial")),
         "urlWebsite": texto(campo(linha, "urlWebsite")),
-        "dataNascimento": data_iso(campo(linha, "dataNascimento")),
-        "dataFalecimento": data_iso(campo(linha, "dataFalecimento")),
+        "dataNascimento": data_bson(campo(linha, "dataNascimento")),
+        "dataFalecimento": data_bson(campo(linha, "dataFalecimento")),
         "ufNascimento": texto(campo(linha, "ufNascimento")),
         "municipioNascimento": texto(campo(linha, "municipioNascimento")),
     }
@@ -172,7 +183,6 @@ def transformar_ocupacao(linha: dict) -> dict:
         "entidadePais": texto(campo(linha, "entidadePais")),
         "anoInicio": ano_ini,
         "anoFim": ano_fim,
-        "tipoAtividade": None,
     }
 
 
@@ -181,23 +191,43 @@ def transformar_despesa(linha: dict) -> dict:
     if not id_dep:
         raise ValueError("Despesa institucional sem ideCadastro")
 
-    ide_doc = texto(campo(linha, "ideDocumento"))
-    num_doc = texto(campo(linha, "txtNumero"))
-    data_emissao = data_iso(campo(linha, "datEmissao"))
+    ano = inteiro(campo(linha, "numAno")) or 2026
+    mes = inteiro(campo(linha, "numMes")) or 1
+    tipo = texto(campo(linha, "txtDescricao")) or "NÃO INFORMADA"
+    fornecedor = texto(campo(linha, "txtFornecedor"))
+    cnpj_cpf = texto(campo(linha, "txtCNPJCPF"))
+    vlr_doc = decimal(campo(linha, "vlrDocumento"))
     vlr_liq = decimal(campo(linha, "vlrLiquido"))
-    chave_doc = ide_doc or hash_curto(id_dep, num_doc, data_emissao, str(vlr_liq))
+
+    chave_doc = hash_curto(
+        id_dep,
+        texto(campo(linha, "ideDocumento")),
+        texto(campo(linha, "txtNumero")),
+        data_iso(campo(linha, "datEmissao")),
+        str(vlr_doc),
+        str(vlr_liq),
+        str(decimal(campo(linha, "vlrGlosa"))),
+        str(ano),
+        str(mes),
+        texto(campo(linha, "numSubCota")),
+        tipo,
+        fornecedor,
+        cnpj_cpf,
+        texto(campo(linha, "numRessarcimento")),
+        texto(campo(linha, "numParcela")),
+    )
 
     return {
         "_id": f"desp_{chave_doc}",
         "id_deputado": id_dep,
-        "ano": inteiro(campo(linha, "numAno")) or 2026,
-        "mes": inteiro(campo(linha, "numMes")) or 1,
-        "tipoDespesa": texto(campo(linha, "txtDescricao")) or "NÃO INFORMADA",
-        "nomeFornecedor": texto(campo(linha, "txtFornecedor")),
-        "cnpjCpfFornecedor": texto(campo(linha, "txtCNPJCPF")),
-        "valorDocumento": decimal(campo(linha, "vlrDocumento")),
+        "ano": ano,
+        "mes": mes,
+        "tipoDespesa": tipo,
+        "nomeFornecedor": fornecedor,
+        "cnpjCpfFornecedor": cnpj_cpf,
+        "valorDocumento": vlr_doc,
         "valorLiquido": vlr_liq,
-        "dataDocumento": data_emissao,
+        "dataDocumento": data_bson(campo(linha, "datEmissao")),
         "urlDocumento": texto(campo(linha, "urlDocumento")),
     }
 
