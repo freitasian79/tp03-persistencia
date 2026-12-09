@@ -1,3 +1,4 @@
+from app import rotas_deputados
 import time
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
@@ -15,6 +16,8 @@ app = FastAPI(
     description="API REST em FastAPI sobre dados abertos da Câmara dos Deputados armazenados em MongoDB.",
     version="1.0.0",
 )
+
+app.include_router(rotas_deputados.router)
 
 
 @app.middleware("http")
