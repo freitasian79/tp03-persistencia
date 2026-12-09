@@ -92,7 +92,7 @@ def data_bson(valor: str | None) -> datetime | None:
         return None
 
     try: 
-        return datetime.strftime(iso, "%Y-%m-%d")
+        return datetime.strptime(iso, "%Y-%m-%d")
 
     except ValueError:
         return None
