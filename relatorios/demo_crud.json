@@ -1,0 +1,32 @@
+{
+  "colecao_temporaria": "demo_crud_6b5aeee8892e42c7a5f51a5178b77014",
+  "insert_one": "demo_1",
+  "insert_many": [
+    "demo_2",
+    "demo_3"
+  ],
+  "find_one": {
+    "_id": "demo_1",
+    "valorLiquido": 100.0,
+    "situacao": "pendente"
+  },
+  "update_one": 1,
+  "update_many": 2,
+  "consulta_find": {
+    "valorLiquido": {
+      "$gt": 100,
+      "$lt": 300
+    }
+  },
+  "find": [
+    {
+      "_id": "demo_2",
+      "valorLiquido": 200.0,
+      "situacao": "conferida"
+    }
+  ],
+  "delete_one": 1,
+  "delete_many": 2,
+  "registros_restantes": 0,
+  "colecao_removida": true
+}

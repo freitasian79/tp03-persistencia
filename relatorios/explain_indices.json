@@ -1,0 +1,286 @@
+{
+  "colecao_origem": "despesas",
+  "documentos_copiados": 130548,
+  "consulta": {
+    "dataDocumento": {
+      "$gte": "2026-01-01 00:00:00",
+      "$lte": "2026-01-31 23:59:59.999999"
+    }
+  },
+  "indice": "dataDocumento_1",
+  "sem_indice": {
+    "etapas": [
+      "COLLSCAN"
+    ],
+    "documentos_retornados": 8266,
+    "documentos_examinados": 130548,
+    "chaves_examinadas": 0,
+    "tempo_ms": 143
+  },
+  "com_indice": {
+    "etapas": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "documentos_retornados": 8266,
+    "documentos_examinados": 8266,
+    "chaves_examinadas": 8266,
+    "tempo_ms": 34
+  },
+  "explain_sem_indice": {
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "tp03_validacao.explain_despesas_5f44a12257884297847d194788283eb8",
+      "parsedQuery": {
+        "$and": [
+          {
+            "dataDocumento": {
+              "$lte": "2026-01-31 23:59:59.999000"
+            }
+          },
+          {
+            "dataDocumento": {
+              "$gte": "2026-01-01 00:00:00"
+            }
+          }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "1ABE9E7C",
+      "planCacheShapeHash": "1ABE9E7C",
+      "planCacheKey": "D44B8D94",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "dataDocumento": {
+                "$lte": "2026-01-31 23:59:59.999000"
+              }
+            },
+            {
+              "dataDocumento": {
+                "$gte": "2026-01-01 00:00:00"
+              }
+            }
+          ]
+        },
+        "direction": "forward"
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 8266,
+      "executionTimeMillis": 143,
+      "totalKeysExamined": 0,
+      "totalDocsExamined": 130548,
+      "executionStages": {
+        "isCached": false,
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "dataDocumento": {
+                "$lte": "2026-01-31 23:59:59.999000"
+              }
+            },
+            {
+              "dataDocumento": {
+                "$gte": "2026-01-01 00:00:00"
+              }
+            }
+          ]
+        },
+        "nReturned": 8266,
+        "executionTimeMillisEstimate": 121,
+        "works": 130549,
+        "advanced": 8266,
+        "needTime": 122282,
+        "needYield": 0,
+        "saveState": 9,
+        "restoreState": 9,
+        "isEOF": 1,
+        "direction": "forward",
+        "docsExamined": 130548
+      }
+    },
+    "queryShapeHash": "F65EE64883FCB9EAA407D70A80A530889EF3FF8CCCF1100796FD6CBDDAC5EABF",
+    "command": {
+      "find": "explain_despesas_5f44a12257884297847d194788283eb8",
+      "filter": {
+        "dataDocumento": {
+          "$gte": "2026-01-01 00:00:00",
+          "$lte": "2026-01-31 23:59:59.999000"
+        }
+      },
+      "$db": "tp03_validacao"
+    },
+    "serverInfo": {
+      "host": "4340b78bf5f6",
+      "port": 27017,
+      "version": "8.0.40",
+      "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1.0
+  },
+  "explain_com_indice": {
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "tp03_validacao.explain_despesas_5f44a12257884297847d194788283eb8",
+      "parsedQuery": {
+        "$and": [
+          {
+            "dataDocumento": {
+              "$lte": "2026-01-31 23:59:59.999000"
+            }
+          },
+          {
+            "dataDocumento": {
+              "$gte": "2026-01-01 00:00:00"
+            }
+          }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "1ABE9E7C",
+      "planCacheShapeHash": "1ABE9E7C",
+      "planCacheKey": "A9EF7E0E",
+      "optimizationTimeMillis": 0,
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "FETCH",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "dataDocumento": 1
+          },
+          "indexName": "dataDocumento_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "dataDocumento": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "dataDocumento": [
+              "[new Date(1767225600000), new Date(1769903999999)]"
+            ]
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 8266,
+      "executionTimeMillis": 34,
+      "totalKeysExamined": 8266,
+      "totalDocsExamined": 8266,
+      "executionStages": {
+        "isCached": false,
+        "stage": "FETCH",
+        "nReturned": 8266,
+        "executionTimeMillisEstimate": 20,
+        "works": 8267,
+        "advanced": 8266,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 1,
+        "isEOF": 1,
+        "docsExamined": 8266,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 8266,
+          "executionTimeMillisEstimate": 1,
+          "works": 8267,
+          "advanced": 8266,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 1,
+          "restoreState": 1,
+          "isEOF": 1,
+          "keyPattern": {
+            "dataDocumento": 1
+          },
+          "indexName": "dataDocumento_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "dataDocumento": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "dataDocumento": [
+              "[new Date(1767225600000), new Date(1769903999999)]"
+            ]
+          },
+          "keysExamined": 8266,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0
+        }
+      }
+    },
+    "queryShapeHash": "F65EE64883FCB9EAA407D70A80A530889EF3FF8CCCF1100796FD6CBDDAC5EABF",
+    "command": {
+      "find": "explain_despesas_5f44a12257884297847d194788283eb8",
+      "filter": {
+        "dataDocumento": {
+          "$gte": "2026-01-01 00:00:00",
+          "$lte": "2026-01-31 23:59:59.999000"
+        }
+      },
+      "$db": "tp03_validacao"
+    },
+    "serverInfo": {
+      "host": "4340b78bf5f6",
+      "port": 27017,
+      "version": "8.0.40",
+      "gitVersion": "64a02417d09c0fed482bc8ac72ac57125884961e"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "ok": 1.0
+  }
+}

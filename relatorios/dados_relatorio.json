@@ -1,0 +1,498 @@
+{
+  "ano": 2026,
+  "gerado_em": "2026-12-10T19:27:32+00:00",
+  "total_gasto": 165238501.61,
+  "quantidade_notas": 130548,
+  "despesas_por_mes": [
+    {
+      "quantidade_notas": 10039,
+      "ano": 2026,
+      "mes": 1,
+      "valor_bruto": 17411805.53,
+      "valor_liquido": 17035698.31
+    },
+    {
+      "quantidade_notas": 12958,
+      "ano": 2026,
+      "mes": 2,
+      "valor_bruto": 18621047.72,
+      "valor_liquido": 18200912.57
+    },
+    {
+      "quantidade_notas": 16505,
+      "ano": 2026,
+      "mes": 3,
+      "valor_bruto": 21301787.57,
+      "valor_liquido": 20869279.0
+    },
+    {
+      "quantidade_notas": 15267,
+      "ano": 2026,
+      "mes": 4,
+      "valor_bruto": 21040479.78,
+      "valor_liquido": 20541032.59
+    },
+    {
+      "quantidade_notas": 16343,
+      "ano": 2026,
+      "mes": 5,
+      "valor_bruto": 23667448.7,
+      "valor_liquido": 23252245.02
+    },
+    {
+      "quantidade_notas": 14532,
+      "ano": 2026,
+      "mes": 6,
+      "valor_bruto": 13303007.73,
+      "valor_liquido": 12632258.09
+    },
+    {
+      "quantidade_notas": 14179,
+      "ano": 2026,
+      "mes": 7,
+      "valor_bruto": 11731173.47,
+      "valor_liquido": 11297852.11
+    },
+    {
+      "quantidade_notas": 10635,
+      "ano": 2026,
+      "mes": 8,
+      "valor_bruto": 10259208.07,
+      "valor_liquido": 9680116.04
+    },
+    {
+      "quantidade_notas": 6900,
+      "ano": 2026,
+      "mes": 9,
+      "valor_bruto": 8368344.86,
+      "valor_liquido": 8001211.08
+    },
+    {
+      "quantidade_notas": 8842,
+      "ano": 2026,
+      "mes": 10,
+      "valor_bruto": 19094695.3,
+      "valor_liquido": 18670425.52
+    },
+    {
+      "quantidade_notas": 4348,
+      "ano": 2026,
+      "mes": 11,
+      "valor_bruto": 5111179.51,
+      "valor_liquido": 5057471.28
+    }
+  ],
+  "despesas_por_partido": [
+    {
+      "quantidade_notas": 25804,
+      "deputados_com_despesa": 101,
+      "partido": "PL",
+      "total_gasto": 29161437.1,
+      "media_por_deputado": 288727.1
+    },
+    {
+      "quantidade_notas": 23397,
+      "deputados_com_despesa": 71,
+      "partido": "PT",
+      "total_gasto": 22344543.16,
+      "media_por_deputado": 314711.88
+    },
+    {
+      "quantidade_notas": 12025,
+      "deputados_com_despesa": 56,
+      "partido": "UNIÃO",
+      "total_gasto": 18130505.86,
+      "media_por_deputado": 323759.03
+    },
+    {
+      "quantidade_notas": 11720,
+      "deputados_com_despesa": 52,
+      "partido": "PP",
+      "total_gasto": 15758984.57,
+      "media_por_deputado": 303057.4
+    },
+    {
+      "quantidade_notas": 11853,
+      "deputados_com_despesa": 53,
+      "partido": "PSD",
+      "total_gasto": 15273146.25,
+      "media_por_deputado": 288172.57
+    },
+    {
+      "quantidade_notas": 9796,
+      "deputados_com_despesa": 51,
+      "partido": "REPUBLICANOS",
+      "total_gasto": 13584493.52,
+      "media_por_deputado": 266362.62
+    },
+    {
+      "quantidade_notas": 7902,
+      "deputados_com_despesa": 41,
+      "partido": "MDB",
+      "total_gasto": 11895426.22,
+      "media_por_deputado": 290132.35
+    },
+    {
+      "quantidade_notas": 5660,
+      "deputados_com_despesa": 32,
+      "partido": "PODE",
+      "total_gasto": 9689693.88,
+      "media_por_deputado": 302802.93
+    },
+    {
+      "quantidade_notas": 4179,
+      "deputados_com_despesa": 19,
+      "partido": "PSDB",
+      "total_gasto": 5515076.72,
+      "media_por_deputado": 290267.2
+    },
+    {
+      "quantidade_notas": 4289,
+      "deputados_com_despesa": 17,
+      "partido": "PSB",
+      "total_gasto": 5191659.16,
+      "media_por_deputado": 305391.72
+    },
+    {
+      "quantidade_notas": 2075,
+      "deputados_com_despesa": 11,
+      "partido": "PCdoB",
+      "total_gasto": 3487648.84,
+      "media_por_deputado": 317058.99
+    },
+    {
+      "quantidade_notas": 3690,
+      "deputados_com_despesa": 14,
+      "partido": "PSOL",
+      "total_gasto": 3353527.67,
+      "media_por_deputado": 239537.69
+    },
+    {
+      "quantidade_notas": 2163,
+      "deputados_com_despesa": 11,
+      "partido": "PDT",
+      "total_gasto": 3307981.79,
+      "media_por_deputado": 300725.62
+    },
+    {
+      "quantidade_notas": 1807,
+      "deputados_com_despesa": 6,
+      "partido": "PV",
+      "total_gasto": 2289449.18,
+      "media_por_deputado": 381574.86
+    },
+    {
+      "quantidade_notas": 810,
+      "deputados_com_despesa": 6,
+      "partido": "SOLIDARIEDADE",
+      "total_gasto": 1394921.41,
+      "media_por_deputado": 232486.9
+    },
+    {
+      "quantidade_notas": 578,
+      "deputados_com_despesa": 7,
+      "partido": "REDE",
+      "total_gasto": 1253072.81,
+      "media_por_deputado": 179010.4
+    },
+    {
+      "quantidade_notas": 661,
+      "deputados_com_despesa": 6,
+      "partido": "AVANTE",
+      "total_gasto": 1189851.46,
+      "media_por_deputado": 198308.58
+    },
+    {
+      "quantidade_notas": 1047,
+      "deputados_com_despesa": 5,
+      "partido": "NOVO",
+      "total_gasto": 1037500.39,
+      "media_por_deputado": 207500.08
+    },
+    {
+      "quantidade_notas": 341,
+      "deputados_com_despesa": 2,
+      "partido": "CIDADANIA",
+      "total_gasto": 728259.51,
+      "media_por_deputado": 364129.76
+    },
+    {
+      "quantidade_notas": 707,
+      "deputados_com_despesa": 3,
+      "partido": "PRD",
+      "total_gasto": 544530.62,
+      "media_por_deputado": 181510.21
+    },
+    {
+      "quantidade_notas": 44,
+      "deputados_com_despesa": 1,
+      "partido": "MISSÃO",
+      "total_gasto": 106791.49,
+      "media_por_deputado": 106791.49
+    }
+  ],
+  "top_fornecedores": [
+    {
+      "fornecedor": "PANTANAL VEÍCULOS LTDA",
+      "quantidade_notas": 630,
+      "cnpj_cpf": "073.193.230/0019-1",
+      "total_recebido": 3024327.6,
+      "deputados_atendidos": 65
+    },
+    {
+      "fornecedor": "Facebook Serviços Online do Brasil Ltda.",
+      "quantidade_notas": 403,
+      "cnpj_cpf": "133.470.160/0011-7",
+      "total_recebido": 2183146.93,
+      "deputados_atendidos": 120
+    },
+    {
+      "fornecedor": "NOVACAR LOCADORA DE VEICULOS LTDA",
+      "quantidade_notas": 216,
+      "cnpj_cpf": "193.747.910/0014-8",
+      "total_recebido": 1338645.32,
+      "deputados_atendidos": 24
+    },
+    {
+      "fornecedor": "SUPREMA MOBILIDADE LTDA",
+      "quantidade_notas": 192,
+      "cnpj_cpf": "248.943.970/0017-0",
+      "total_recebido": 1213677.67,
+      "deputados_atendidos": 20
+    },
+    {
+      "fornecedor": "TELEFONICA BRASIL S.A.",
+      "quantidade_notas": 1973,
+      "cnpj_cpf": "025.581.570/0016-2",
+      "total_recebido": 1018233.19,
+      "deputados_atendidos": 215
+    },
+    {
+      "fornecedor": "HPE AUTOMOTORES DO BRASIL LTDA",
+      "quantidade_notas": 71,
+      "cnpj_cpf": "460.540.090/0018-6",
+      "total_recebido": 788698.82,
+      "deputados_atendidos": 11
+    },
+    {
+      "fornecedor": "PONTA LOCACAO DE VEICULOS LTDA",
+      "quantidade_notas": 85,
+      "cnpj_cpf": "427.618.720/0011-2",
+      "total_recebido": 709150.0,
+      "deputados_atendidos": 8
+    },
+    {
+      "fornecedor": "ELDORADO COMUNICACAO E JORNALISMO LTDA",
+      "quantidade_notas": 77,
+      "cnpj_cpf": "378.947.490/0013-0",
+      "total_recebido": 658600.0,
+      "deputados_atendidos": 16
+    },
+    {
+      "fornecedor": "Pontual Loc Car ltda",
+      "quantidade_notas": 116,
+      "cnpj_cpf": "123.056.220/0010-7",
+      "total_recebido": 636628.51,
+      "deputados_atendidos": 9
+    },
+    {
+      "fornecedor": "LEVVA MOBILIDADE LTDA",
+      "quantidade_notas": 79,
+      "cnpj_cpf": "490.008.150/0016-0",
+      "total_recebido": 615200.0,
+      "deputados_atendidos": 7
+    }
+  ],
+  "bancadas_por_genero": [
+    {
+      "total_deputados": 6,
+      "partido": "AVANTE",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 1,
+      "partido": "CIDADANIA",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 2,
+      "partido": "CIDADANIA",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 9,
+      "partido": "MDB",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 39,
+      "partido": "MDB",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 1,
+      "partido": "MISSÃO",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 1,
+      "partido": "NOVO",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 4,
+      "partido": "NOVO",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 5,
+      "partido": "PCdoB",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 6,
+      "partido": "PCdoB",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 2,
+      "partido": "PDT",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 12,
+      "partido": "PDT",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 24,
+      "partido": "PL",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 92,
+      "partido": "PL",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 5,
+      "partido": "PODE",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 31,
+      "partido": "PODE",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 9,
+      "partido": "PP",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 53,
+      "partido": "PP",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 4,
+      "partido": "PRD",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 4,
+      "partido": "PSB",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 14,
+      "partido": "PSB",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 6,
+      "partido": "PSD",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 57,
+      "partido": "PSD",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 19,
+      "partido": "PSDB",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 9,
+      "partido": "PSOL",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 6,
+      "partido": "PSOL",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 20,
+      "partido": "PT",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 59,
+      "partido": "PT",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 6,
+      "partido": "PV",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 3,
+      "partido": "REDE",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 4,
+      "partido": "REDE",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 12,
+      "partido": "REPUBLICANOS",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 48,
+      "partido": "REPUBLICANOS",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 1,
+      "partido": "S.PART.",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 1,
+      "partido": "SOLIDARIEDADE",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 7,
+      "partido": "SOLIDARIEDADE",
+      "sexo": "M"
+    },
+    {
+      "total_deputados": 7,
+      "partido": "UNIÃO",
+      "sexo": "F"
+    },
+    {
+      "total_deputados": 59,
+      "partido": "UNIÃO",
+      "sexo": "M"
+    }
+  ]
+}
