@@ -180,6 +180,14 @@ class PaginaDespesas(BaseModel):
     itens: list[DespesaOut]
 
 
+class PaginaOcupacoes(BaseModel):
+    total: int
+    pagina: int
+    tamanho: int
+    total_paginas: int
+    itens: list[OcupacaoOut]
+
+
 class PaginaFrentes(BaseModel):
     total: int
     pagina: int

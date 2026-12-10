@@ -32,6 +32,7 @@ def listar_deputados(
     com_website: bool | None = None,
     com_rede_social: bool | None = None,
     ids: list[str] | None = None,
+    partido: str | None = None,
 ) -> dict:
     filtro: dict = {}
 
@@ -70,7 +71,11 @@ def listar_deputados(
     elif com_rede_social is False:
         filtro["urlRedeSocial"] = {"$size": 0}
 
-    if ids:
+    if partido:
+        filtro_partido = {"siglaPartido": {"$regex": f"^{re.escape(partido.strip())}$", "$options": "i"}}
+        ids_partido = db["gabinetes"].distinct("id_deputado", filtro_partido)
+        filtro["id_deputado"] = {"$in": [i for i in ids_partido if ids is None or i in ids]}
+    elif ids:
         filtro["id_deputado"] = {"$in": ids}
 
     campo_ordem = pag.ordenar_por if pag.ordenar_por in CAMPOS_ORDENACAO_DEPUTADOS else "nome"
@@ -84,6 +89,10 @@ def listar_deputados(
         .limit(pag.limit)
     )
     return montar_pagina(list(cursor), total, pag)
+
+
+def existe_deputado(db: Database, id_deputado: str) -> bool:
+    return db["deputados"].find_one({"id_deputado": id_deputado}, {"_id": 1}) is not None
 
 
 def obter_deputado_detalhe(db: Database, id_deputado: str, limite_despesas: int = 20) -> dict | None:

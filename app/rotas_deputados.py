@@ -1,10 +1,14 @@
+from datetime import date
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pymongo.database import Database
 
 from app import consultas_deputados as consultas
 from app.database import get_db
-from app.dependencias import PaginacaoParams, validar_id_deputado
-from app.schemas import ComparativoDeputadosOut, DeputadoDetalheOut, PaginaDeputados
+from app.dependencias import PaginacaoOcupacoesParams, PaginacaoParams, validar_id_deputado
+from app.schemas import (
+    ComparativoDeputadosOut, DeputadoDetalheOut, GabineteOut,
+    PaginaDeputados, PaginaFrentes, PaginaOcupacoes,
+)
 
 router = APIRouter(prefix="/deputados", tags=["Deputados"])
 
@@ -15,9 +19,14 @@ def listar_deputados(
     uf: str | None = Query(None, min_length=2, max_length=2, description="UF (ex: CE, SP)"),
     sexo: str | None = Query(None, pattern="^(M|F|m|f)$"),
     legislatura: int | None = Query(None, ge=1),
+    partido: str | None = Query(None),
+    nascimento_de: date | None = Query(None),
+    nascimento_ate: date | None = Query(None),
     pag: PaginacaoParams = Depends(),
     db: Database = Depends(get_db),
 ):
+    if nascimento_de and nascimento_ate and nascimento_de > nascimento_ate:
+        raise HTTPException(status_code=422, detail="A data inicial deve ser anterior ou igual à data final.")
     return consultas.listar_deputados(
         db=db,
         pag=pag,
@@ -25,6 +34,9 @@ def listar_deputados(
         uf=uf,
         sexo=sexo,
         legislatura=legislatura,
+        partido=partido,
+        nascido_de=nascimento_de.isoformat() if nascimento_de else None,
+        nascido_ate=nascimento_ate.isoformat() if nascimento_ate else None,
     )
 
 
@@ -34,6 +46,8 @@ def comparar_deputados(
     ano: int = Query(2026, ge=2000, le=2030, description="Ano de referência das despesas"),
     db: Database = Depends(get_db),
 ):
+    if len(set(ids)) != len(ids):
+        raise HTTPException(status_code=422, detail="Informe IDs de deputados distintos.")
     for dep_id in ids:
         if not dep_id.isdigit():
             raise HTTPException(status_code=422, detail=f"ID inválido: {dep_id}")
@@ -54,3 +68,40 @@ def detalhar_deputado(
     if not deputado:
         raise HTTPException(status_code=404, detail=f"Deputado {id_deputado} não encontrado.")
     return deputado
+
+
+def _verificar_deputado(db: Database, id_deputado: str) -> None:
+    if not consultas.existe_deputado(db, id_deputado):
+        raise HTTPException(status_code=404, detail=f"Deputado {id_deputado} não encontrado.")
+
+
+@router.get("/{id_deputado}/gabinete", response_model=GabineteOut)
+def obter_gabinete_deputado(
+    id_deputado: str = Depends(validar_id_deputado),
+    db: Database = Depends(get_db),
+):
+    _verificar_deputado(db, id_deputado)
+    gabinete = consultas.listar_gabinete_deputado(db, id_deputado)
+    if not gabinete:
+        raise HTTPException(status_code=404, detail=f"Gabinete do deputado {id_deputado} não encontrado.")
+    return gabinete
+
+
+@router.get("/{id_deputado}/ocupacoes", response_model=PaginaOcupacoes)
+def listar_ocupacoes_deputado(
+    id_deputado: str = Depends(validar_id_deputado),
+    pag: PaginacaoParams = Depends(PaginacaoOcupacoesParams),
+    db: Database = Depends(get_db),
+):
+    _verificar_deputado(db, id_deputado)
+    return consultas.listar_ocupacoes_deputado(db, id_deputado, pag)
+
+
+@router.get("/{id_deputado}/frentes", response_model=PaginaFrentes)
+def listar_frentes_deputado(
+    id_deputado: str = Depends(validar_id_deputado),
+    pag: PaginacaoParams = Depends(),
+    db: Database = Depends(get_db),
+):
+    _verificar_deputado(db, id_deputado)
+    return consultas.listar_frentes_deputado(db, id_deputado, pag)

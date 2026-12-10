@@ -19,6 +19,17 @@ class PaginacaoParams:
         self.direcao = ASCENDING if ordem == "asc" else DESCENDING
 
 
+class PaginacaoOcupacoesParams(PaginacaoParams):
+    def __init__(
+        self,
+        pagina: int = Query(1, ge=1),
+        tamanho: int = Query(20, ge=1, le=100),
+        ordenar_por: str | None = Query(None),
+        ordem: str = Query("desc", pattern="^(asc|desc)$"),
+    ):
+        super().__init__(pagina, tamanho, ordenar_por, ordem)
+
+
 def validar_id_deputado(id_deputado: str = Path(...)) -> str:
     if not id_deputado.isdigit():
         raise HTTPException(

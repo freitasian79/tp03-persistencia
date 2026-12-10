@@ -1,9 +1,10 @@
-from app import rotas_deputados
+from app import rotas_deputados, rotas_frentes, rotas_gabinetes, rotas_ocupacoes
 import time
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pymongo.errors import PyMongoError
+from starlette.exceptions import HTTPException
 
 from app.config import mongo_db_name
 from app.database import get_client, get_db
@@ -18,6 +19,9 @@ app = FastAPI(
 )
 
 app.include_router(rotas_deputados.router)
+app.include_router(rotas_frentes.router)
+app.include_router(rotas_gabinetes.router)
+app.include_router(rotas_ocupacoes.router)
 
 
 @app.middleware("http")
@@ -40,6 +44,7 @@ async def http_exception_handler(request: Request, exc: HTTPException):
     return JSONResponse(
         status_code=exc.status_code,
         content={"erro": exc.detail, "status": exc.status_code},
+        headers=exc.headers,
     )
 
 
