@@ -7,7 +7,7 @@ from uuid import uuid4
 from fastapi.testclient import TestClient
 from pymongo import MongoClient
 
-from app.database import get_db
+from app.database import criar_indices, get_db
 from app.main import app
 
 
@@ -46,6 +46,17 @@ class ApiTest(unittest.TestCase):
             "_id": "frente_10", "id_frente": "10", "titulo": "Educação", "idLegislatura": 57,
             "deputados_ids": ["1", "2"], "coordenador": {"id_deputado": "1", "nome": "Ana"},
         })
+        cls.db.despesas.insert_many([
+            {"_id": "desp_1", "id_deputado": "1", "ano": 2026, "mes": 1, "tipoDespesa": "DIVULGAÇÃO",
+             "nomeFornecedor": "Fornecedor Um", "cnpjCpfFornecedor": "001", "valorDocumento": 120.0,
+             "valorLiquido": 100.0, "dataDocumento": datetime(2026, 1, 31, 23, 59, 59, 999000)},
+            {"_id": "desp_2", "id_deputado": "1", "ano": 2026, "mes": 2, "tipoDespesa": "PASSAGENS",
+             "nomeFornecedor": "Fornecedor Dois", "cnpjCpfFornecedor": "002", "valorDocumento": 300.0,
+             "valorLiquido": 300.0, "dataDocumento": datetime(2026, 2, 1)},
+            {"_id": "desp_3", "id_deputado": "2", "ano": 2026, "mes": 1, "tipoDespesa": "DIVULGAÇÃO",
+             "nomeFornecedor": "Fornecedor Um", "cnpjCpfFornecedor": "001", "valorDocumento": 200.0,
+             "valorLiquido": 200.0, "dataDocumento": datetime(2026, 1, 15)},
+        ])
         app.dependency_overrides[get_db] = lambda: cls.db
         cls.addClassCleanup(app.dependency_overrides.clear)
         cls.client = TestClient(app)
@@ -114,6 +125,53 @@ class ApiTest(unittest.TestCase):
                 resposta = self.client.get(caminho)
                 self.assertEqual(resposta.status_code, 422)
                 self.assertEqual(resposta.json()["status"], 422)
+
+    def test_despesas_com_intervalo_inclusivo_e_filtros_combinados(self):
+        params = {
+            "data_inicio": "2026-01-01", "data_fim": "2026-01-31", "valor_min": 100, "valor_max": 200,
+            "fornecedor": "um", "cnpj_cpf": "001", "tipo": "divulg", "ano": 2026, "mes": 1,
+            "ordenar_por": "valorLiquido", "ordem": "desc",
+        }
+        resposta = self.client.get("/despesas", params=params)
+        self.assertEqual(resposta.status_code, 200)
+        self.assertEqual(resposta.json()["total"], 2)
+        self.assertEqual([d["_id"] for d in resposta.json()["itens"]], ["desp_3", "desp_1"])
+        notas = self.client.get("/deputados/1/despesas", params={
+            "data_inicio": "2026-01-31", "data_fim": "2026-01-31", "ano": 2026, "mes": 1,
+            "tipo": "divulg", "valor_min": 100, "valor_max": 100,
+        })
+        self.assertEqual(notas.status_code, 200)
+        self.assertEqual([d["_id"] for d in notas.json()["itens"]], ["desp_1"])
+
+    def test_despesas_paginacao_e_deputado_sem_notas(self):
+        resposta = self.client.get("/despesas?tamanho=1&pagina=2&ordenar_por=valorLiquido&ordem=desc")
+        self.assertEqual(resposta.status_code, 200)
+        self.assertEqual(resposta.json()["itens"][0]["valorLiquido"], 200)
+        self.assertEqual(resposta.json()["total_paginas"], 3)
+        self.assertEqual(self.client.get("/deputados/3/despesas").json()["total"], 0)
+        self.assertEqual(self.client.get("/deputados/999/despesas").status_code, 404)
+
+    def test_despesas_rejeitam_faixas_invalidas(self):
+        for caminho in ["/despesas", "/deputados/1/despesas"]:
+            for params in [
+                {"data_inicio": "2026-02-01", "data_fim": "2026-01-01"},
+                {"data_inicio": "2026-02-31"}, {"valor_min": 200, "valor_max": 100},
+                {"mes": 13}, {"valor_min": "nan"}, {"valor_max": "inf"},
+            ]:
+                with self.subTest(caminho=caminho, params=params):
+                    resposta = self.client.get(caminho, params=params)
+                    self.assertEqual(resposta.status_code, 422)
+                    self.assertEqual(resposta.json()["status"], 422)
+
+    def test_indice_de_data_substitui_o_indice_com_erro(self):
+        self.db.despesas.create_index("dataDocumeto")
+        criar_indices(self.db)
+        indices = self.db.despesas.index_information()
+        self.assertNotIn("dataDocumeto_1", indices)
+        notas = list(self.db.despesas.find({
+            "dataDocumento": {"$gte": datetime(2026, 1, 1), "$lt": datetime(2026, 2, 1)},
+        }).hint("dataDocumento_1"))
+        self.assertEqual({d["_id"] for d in notas}, {"desp_1", "desp_3"})
 
     def test_recursos_inexistentes(self):
         for caminho in ["/frentes/999", "/deputados/999", "/deputados/999/ocupacoes",

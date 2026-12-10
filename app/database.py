@@ -33,7 +33,7 @@ def criar_indices(db: Database) -> None:
         "despesas": [
             [("id_deputado", ASCENDING), ("ano", ASCENDING), ("mes", ASCENDING)],
             [("tipoDespesa", ASCENDING)],
-            [("dataDocumeto", ASCENDING)],
+            [("dataDocumento", ASCENDING)],
         ],
         "frentes": [
             [("id_frente", ASCENDING)],
@@ -43,3 +43,5 @@ def criar_indices(db: Database) -> None:
     }.items():
         for index in indexes:
             db[collection].create_index(index)
+    if "dataDocumeto_1" in db["despesas"].index_information():
+        db["despesas"].drop_index("dataDocumeto_1")

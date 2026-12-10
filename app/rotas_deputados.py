@@ -4,10 +4,10 @@ from pymongo.database import Database
 
 from app import consultas_deputados as consultas
 from app.database import get_db
-from app.dependencias import PaginacaoOcupacoesParams, PaginacaoParams, validar_id_deputado
+from app.dependencias import PaginacaoOcupacoesParams, PaginacaoParams, validar_faixas, validar_id_deputado
 from app.schemas import (
     ComparativoDeputadosOut, DeputadoDetalheOut, GabineteOut,
-    PaginaDeputados, PaginaFrentes, PaginaOcupacoes,
+    PaginaDeputados, PaginaDespesas, PaginaFrentes, PaginaOcupacoes,
 )
 
 router = APIRouter(prefix="/deputados", tags=["Deputados"])
@@ -105,3 +105,24 @@ def listar_frentes_deputado(
 ):
     _verificar_deputado(db, id_deputado)
     return consultas.listar_frentes_deputado(db, id_deputado, pag)
+
+
+@router.get("/{id_deputado}/despesas", response_model=PaginaDespesas)
+def listar_despesas_deputado(
+    id_deputado: str = Depends(validar_id_deputado),
+    ano: int | None = Query(None, ge=2000, le=2030),
+    mes: int | None = Query(None, ge=1, le=12),
+    tipo: str | None = Query(None),
+    data_inicio: date | None = Query(None),
+    data_fim: date | None = Query(None),
+    valor_min: float | None = Query(None, allow_inf_nan=False),
+    valor_max: float | None = Query(None, allow_inf_nan=False),
+    pag: PaginacaoParams = Depends(),
+    db: Database = Depends(get_db),
+):
+    validar_faixas(data_inicio, data_fim, valor_min, valor_max)
+    _verificar_deputado(db, id_deputado)
+    return consultas.listar_despesas_deputado(
+        db=db, id_deputado=id_deputado, pag=pag, ano=ano, mes=mes, tipo_despesa=tipo,
+        valor_min=valor_min, valor_max=valor_max, data_inicio=data_inicio, data_fim=data_fim,
+    )

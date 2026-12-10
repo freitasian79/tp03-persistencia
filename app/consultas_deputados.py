@@ -1,6 +1,7 @@
 import re
-from datetime import datetime, time
+from datetime import date, datetime, time
 from pymongo.database import Database
+from app.consultas_despesas import listar_despesas
 from app.dependencias import PaginacaoParams, montar_pagina
 
 CAMPOS_ORDENACAO_DEPUTADOS = {
@@ -192,36 +193,13 @@ def listar_despesas_deputado(
     tipo_despesa: str | None = None,
     valor_min: float | None = None,
     valor_max: float | None = None,
+    data_inicio: date | None = None,
+    data_fim: date | None = None,
 ) -> dict:
-    filtro: dict = {"id_deputado": id_deputado}
-
-    if ano is not None:
-        filtro["ano"] = ano
-    if mes is not None:
-        filtro["mes"] = mes
-    if tipo_despesa:
-        filtro["tipoDespesa"] = {"$regex": re.escape(tipo_despesa.strip()), "$options": "i"}
-
-    if valor_min is not None or valor_max is not None:
-        faixa: dict = {}
-        if valor_min is not None:
-            faixa["$gte"] = valor_min
-        if valor_max is not None:
-            faixa["$lte"] = valor_max
-        filtro["valorLiquido"] = faixa
-
-    campos_validos = {"valorLiquido", "valorDocumento", "dataDocumento", "ano", "mes"}
-    campo_ordem = pag.ordenar_por if pag.ordenar_por in campos_validos else "dataDocumento"
-
-    total = db["despesas"].count_documents(filtro)
-    cursor = (
-        db["despesas"]
-        .find(filtro)
-        .sort(campo_ordem, pag.direcao)
-        .skip(pag.skip)
-        .limit(pag.limit)
+    return listar_despesas(
+        db=db, pag=pag, id_deputado=id_deputado, ano=ano, mes=mes, tipo=tipo_despesa,
+        valor_min=valor_min, valor_max=valor_max, data_inicio=data_inicio, data_fim=data_fim,
     )
-    return montar_pagina(list(cursor), total, pag)
 
 
 def comparar_deputados(db: Database, ids: list[str], ano: int = 2026) -> dict:

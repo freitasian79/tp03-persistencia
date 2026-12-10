@@ -1,4 +1,5 @@
 import math
+from datetime import date
 from fastapi import HTTPException, Path, Query
 from pymongo import ASCENDING, DESCENDING
 
@@ -37,6 +38,18 @@ def validar_id_deputado(id_deputado: str = Path(...)) -> str:
             detail="O id_deputado deve conter apenas dígitos numéricos.",
         )
     return id_deputado
+
+
+def validar_faixas(
+    data_inicio: date | None,
+    data_fim: date | None,
+    valor_min: float | None,
+    valor_max: float | None,
+) -> None:
+    if data_inicio and data_fim and data_inicio > data_fim:
+        raise HTTPException(status_code=422, detail="A data inicial deve ser anterior ou igual à data final.")
+    if valor_min is not None and valor_max is not None and valor_min > valor_max:
+        raise HTTPException(status_code=422, detail="O valor mínimo deve ser menor ou igual ao valor máximo.")
 
 
 def montar_pagina(itens: list, total: int, pag: PaginacaoParams) -> dict:
