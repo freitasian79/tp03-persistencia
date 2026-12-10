@@ -1,4 +1,4 @@
-from app import rotas_deputados, rotas_despesas, rotas_frentes, rotas_gabinetes, rotas_ocupacoes
+from app import rotas_deputados, rotas_despesas, rotas_estatisticas, rotas_frentes, rotas_gabinetes, rotas_ocupacoes
 import time
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
@@ -20,6 +20,7 @@ app = FastAPI(
 
 app.include_router(rotas_deputados.router)
 app.include_router(rotas_despesas.router)
+app.include_router(rotas_estatisticas.router)
 app.include_router(rotas_frentes.router)
 app.include_router(rotas_gabinetes.router)
 app.include_router(rotas_ocupacoes.router)

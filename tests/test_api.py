@@ -181,6 +181,65 @@ class ApiTest(unittest.TestCase):
                 self.assertEqual(resposta.status_code, 404)
                 self.assertEqual(resposta.json()["status"], 404)
 
+    def test_estatisticas_de_gastos_preservam_totais(self):
+        ranking = self.client.get("/estatisticas/ranking-despesas?limite=1").json()
+        self.assertEqual((ranking[0]["id_deputado"], ranking[0]["total_gasto"], ranking[0]["ticket_medio"]),
+                         ("1", 400.0, 200.0))
+        partidos = self.client.get("/estatisticas/despesas-por-partido").json()
+        self.assertEqual(sum(p["total_gasto"] for p in partidos), 600.0)
+        abc = next(p for p in partidos if p["partido"] == "ABC")
+        self.assertEqual((abc["quantidade_notas"], abc["deputados_com_despesa"], abc["media_por_deputado"]),
+                         (2, 1, 400.0))
+        meses = self.client.get("/estatisticas/despesas-por-mes").json()
+        self.assertEqual([m["mes"] for m in meses], [1, 2])
+        self.assertEqual(sum(m["valor_liquido"] for m in meses), 600.0)
+        self.assertEqual(sum(m["valor_bruto"] for m in meses), 620.0)
+        fornecedores = self.client.get("/estatisticas/top-fornecedores").json()
+        primeiro = next(f for f in fornecedores if f["cnpj_cpf"] == "001")
+        self.assertEqual((primeiro["total_recebido"], primeiro["deputados_atendidos"]), (300.0, 2))
+
+    def test_estatisticas_de_cadastro_e_relacionamentos(self):
+        nascimento = self.client.get("/estatisticas/deputados-por-uf").json()
+        representacao = self.client.get("/estatisticas/deputados-por-uf?base=representacao").json()
+        self.assertEqual(sum(u["total_deputados"] for u in nascimento), 3)
+        self.assertEqual(sum(u["total_deputados"] for u in representacao), 2)
+        redes = self.client.get("/estatisticas/redes-sociais").json()
+        self.assertEqual({r["plataforma"]: r["total_perfis"] for r in redes},
+                         {"Instagram": 2, "Facebook": 1, "Twitter/X": 1})
+        bancadas = self.client.get("/estatisticas/bancadas-por-genero").json()
+        self.assertEqual(sum(b["total_deputados"] for b in bancadas), 2)
+        frentes = self.client.get("/estatisticas/frentes-mais-numerosas?limite=1").json()
+        self.assertEqual((frentes[0]["id_frente"], frentes[0]["total_membros"]), ("10", 2))
+
+    def test_estatisticas_preservam_gastos_sem_gabinete(self):
+        self.db.despesas.insert_one({
+            "_id": "desp_sem_gabinete", "id_deputado": "3", "ano": 2026, "mes": 2,
+            "tipoDespesa": "OUTRAS", "valorDocumento": 50.0, "valorLiquido": 50.0,
+            "cnpjCpfFornecedor": None,
+        })
+        try:
+            partidos = self.client.get("/estatisticas/despesas-por-partido").json()
+            self.assertEqual(sum(p["total_gasto"] for p in partidos), 650.0)
+            sem_partido = next(p for p in partidos if p["partido"] == "NÃO INFORMADO")
+            self.assertEqual(sem_partido["total_gasto"], 50.0)
+            ranking = self.client.get("/estatisticas/ranking-despesas").json()
+            carla = next(d for d in ranking if d["id_deputado"] == "3")
+            self.assertIsNone(carla["partido"])
+            fornecedores = self.client.get("/estatisticas/top-fornecedores").json()
+            self.assertEqual({f["cnpj_cpf"] for f in fornecedores}, {"001", "002"})
+        finally:
+            self.db.despesas.delete_one({"_id": "desp_sem_gabinete"})
+
+    def test_estatisticas_sem_dados_e_parametros_invalidos(self):
+        for nome in ["ranking-despesas", "despesas-por-partido", "top-fornecedores", "despesas-por-mes"]:
+            resposta = self.client.get(f"/estatisticas/{nome}?ano=2025")
+            self.assertEqual(resposta.status_code, 200)
+            self.assertEqual(resposta.json(), [])
+        for caminho in ["/estatisticas/ranking-despesas?limite=0", "/estatisticas/top-fornecedores?limite=101",
+                        "/estatisticas/deputados-por-uf?base=invalida", "/estatisticas/despesas-por-mes?ano=abc"]:
+            with self.subTest(caminho=caminho):
+                self.assertEqual(self.client.get(caminho).status_code, 422)
+
     def test_sistema_e_indisponibilidade_do_banco(self):
         for caminho in ["/", "/docs", "/openapi.json"]:
             self.assertEqual(self.client.get(caminho).status_code, 200)
