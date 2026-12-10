@@ -1,0 +1,241 @@
+[
+  {
+    "nome": "despesas_por_data",
+    "requisicao": "GET /despesas?data_inicio=2026-01-01&data_fim=2026-01-31&valor_min=1000&ordenar_por=valorLiquido&ordem=desc&tamanho=3",
+    "status_http": 200,
+    "recorte": false,
+    "resposta": {
+      "total": 1665,
+      "pagina": 1,
+      "tamanho": 3,
+      "total_paginas": 555,
+      "itens": [
+        {
+          "_id": "desp_e3c94325481aa16b",
+          "id_deputado": "74356",
+          "ano": 2026,
+          "mes": 1,
+          "tipoDespesa": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "nomeFornecedor": "VG APOIO ADMINISTRATIVO LTDA",
+          "cnpjCpfFornecedor": "411.905.200/0019-1",
+          "valorDocumento": 45000.0,
+          "valorLiquido": 45000.0,
+          "dataDocumento": "2026-01-14T00:00:00",
+          "urlDocumento": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1286/2026/8039072.pdf"
+        },
+        {
+          "_id": "desp_4031d4f6b0bea07e",
+          "id_deputado": "123756",
+          "ano": 2026,
+          "mes": 1,
+          "tipoDespesa": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "nomeFornecedor": "JERSON OLIVEIRA DA SILVA",
+          "cnpjCpfFornecedor": "411.733.390/0017-7",
+          "valorDocumento": 42000.0,
+          "valorLiquido": 42000.0,
+          "dataDocumento": "2026-01-07T00:00:00",
+          "urlDocumento": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2258/2026/8037539.pdf"
+        },
+        {
+          "_id": "desp_900960d659b2130f",
+          "id_deputado": "160610",
+          "ano": 2026,
+          "mes": 1,
+          "tipoDespesa": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "nomeFornecedor": "XCOLORUM GRAFICA & COMUNICAÇÃO VISUAL LTDA",
+          "cnpjCpfFornecedor": "261.308.880/0017-0",
+          "valorDocumento": 35400.0,
+          "valorLiquido": 35400.0,
+          "dataDocumento": "2026-01-10T00:00:00",
+          "urlDocumento": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2265/2026/8038401.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "nome": "fornecedor",
+    "requisicao": "GET /despesas?fornecedor=PANTANAL&tamanho=2&ordenar_por=valorLiquido&ordem=desc",
+    "status_http": 200,
+    "recorte": false,
+    "resposta": {
+      "total": 649,
+      "pagina": 1,
+      "tamanho": 2,
+      "total_paginas": 325,
+      "itens": [
+        {
+          "_id": "desp_a50ef045015ac0ca",
+          "id_deputado": "220625",
+          "ano": 2026,
+          "mes": 5,
+          "tipoDespesa": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+          "nomeFornecedor": "PANTANAL VEÍCULOS LTDA",
+          "cnpjCpfFornecedor": "073.193.230/0019-1",
+          "valorDocumento": 12800.0,
+          "valorLiquido": 12800.0,
+          "dataDocumento": "2026-06-02T00:00:00",
+          "urlDocumento": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3689/2026/8111272.pdf"
+        },
+        {
+          "_id": "desp_1ba0adcbc44f369d",
+          "id_deputado": "220625",
+          "ano": 2026,
+          "mes": 4,
+          "tipoDespesa": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+          "nomeFornecedor": "PANTANAL VEÍCULOS LTDA",
+          "cnpjCpfFornecedor": "073.193.230/0019-1",
+          "valorDocumento": 12800.0,
+          "valorLiquido": 12800.0,
+          "dataDocumento": "2026-05-12T00:00:00",
+          "urlDocumento": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3689/2026/8102385.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "nome": "perfil",
+    "requisicao": "GET /deputados/160541?limite_despesas=1",
+    "status_http": 200,
+    "recorte": true,
+    "resposta": {
+      "id_deputado": "160541",
+      "nome": "Arthur Lira",
+      "gabinete": {
+        "_id": "gab_160541",
+        "id_deputado": "160541",
+        "nome": "17",
+        "predio": "x",
+        "siglaPartido": "PP",
+        "siglaUf": "AL",
+        "sala": "17",
+        "andar": null,
+        "telefone": "3215-5969",
+        "email": "dep.arthurlira@camara.leg.br",
+        "situacao": "Exercício"
+      },
+      "ocupacoes": [
+        {
+          "_id": "ocup_160541_10a8b698e539f488",
+          "id_deputado": "160541",
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160541",
+          "titulo": null,
+          "entidade": null,
+          "entidadeUF": null,
+          "entidadePais": null,
+          "anoInicio": null,
+          "anoFim": null
+        }
+      ],
+      "despesas": [
+        {
+          "_id": "desp_6328cd1cb52a8871",
+          "id_deputado": "160541",
+          "ano": 2026,
+          "mes": 10,
+          "tipoDespesa": "COMBUSTÍVEIS E LUBRIFICANTES.",
+          "nomeFornecedor": "AUTO POSTO GOLDEN GAS LAGO LTDA.",
+          "cnpjCpfFornecedor": "308.792.610/0019-4",
+          "valorDocumento": 200.0,
+          "valorLiquido": 200.0,
+          "dataDocumento": "2026-10-30T00:00:00",
+          "urlDocumento": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8174703"
+        }
+      ]
+    }
+  },
+  {
+    "nome": "frente",
+    "requisicao": "GET /frentes/54152",
+    "status_http": 200,
+    "recorte": true,
+    "resposta": {
+      "id_frente": "54152",
+      "titulo": "Frente Parlamentar Mista em Defesa de Furnas",
+      "idLegislatura": 56,
+      "coordenador": {
+        "id_deputado": "160588",
+        "nome": "Diego Andrade",
+        "siglaPartido": "PSD",
+        "siglaUf": "MG"
+      },
+      "membros": [
+        {
+          "id_deputado": "68720",
+          "nome": "Fábio Henrique"
+        },
+        {
+          "id_deputado": "74400",
+          "nome": "Paulo Pimenta"
+        },
+        {
+          "id_deputado": "204506",
+          "nome": "Marcos Pereira"
+        }
+      ]
+    }
+  },
+  {
+    "nome": "ranking",
+    "requisicao": "GET /estatisticas/ranking-despesas?ano=2026&limite=3",
+    "status_http": 200,
+    "recorte": false,
+    "resposta": [
+      {
+        "id_deputado": "224117",
+        "nome": "Gabriel Mota",
+        "partido": "UNIÃO",
+        "uf": "RR",
+        "total_gasto": 643564.57,
+        "quantidade_notas": 51,
+        "ticket_medio": 12618.91
+      },
+      {
+        "id_deputado": "220544",
+        "nome": "Antonio Andrade",
+        "partido": "PSDB",
+        "uf": "TO",
+        "total_gasto": 607253.99,
+        "quantidade_notas": 237,
+        "ticket_medio": 2562.25
+      },
+      {
+        "id_deputado": "74454",
+        "nome": "Eunício Oliveira",
+        "partido": "MDB",
+        "uf": "CE",
+        "total_gasto": 586795.32,
+        "quantidade_notas": 31,
+        "ticket_medio": 18928.88
+      }
+    ]
+  },
+  {
+    "nome": "partidos",
+    "requisicao": "GET /estatisticas/despesas-por-partido?ano=2026",
+    "status_http": 200,
+    "recorte": true,
+    "resposta": [
+      {
+        "partido": "PL",
+        "total_gasto": 29161437.1,
+        "quantidade_notas": 25804,
+        "deputados_com_despesa": 101,
+        "media_por_deputado": 288727.1
+      },
+      {
+        "partido": "PT",
+        "total_gasto": 22344543.16,
+        "quantidade_notas": 23397,
+        "deputados_com_despesa": 71,
+        "media_por_deputado": 314711.88
+      },
+      {
+        "partido": "UNIÃO",
+        "total_gasto": 18130505.86,
+        "quantidade_notas": 12025,
+        "deputados_com_despesa": 56,
+        "media_por_deputado": 323759.03
+      }
+    ]
+  }
+]
