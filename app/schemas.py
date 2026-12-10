@@ -29,6 +29,7 @@ class GabineteOut(MongoSchema):
 
 class OcupacaoOut(MongoSchema):
     id_deputado: str
+    uri: str | None = None
     titulo: str | None = None
     entidade: str | None = None
     entidadeUF: str | None = None
@@ -53,6 +54,13 @@ class DespesaOut(MongoSchema):
 
 
 
+class CoordenadorOut(BaseModel):
+    id_deputado: str | None = None
+    nome: str | None = None
+    siglaPartido: str | None = None
+    siglaUf: str | None = None
+
+
 class FrenteOut(MongoSchema):
     id_frente: str
     titulo: str
@@ -60,7 +68,8 @@ class FrenteOut(MongoSchema):
     situacao: str | None = None
     telefone: str | None = None
     email: str | None = None
-    keywords: list[str] = Field(default_factory=list)
+    urlDocumento: str | None = None
+    coordenador: CoordenadorOut | None = None
     deputados_ids: list[str] = Field(default_factory=list)
 
 

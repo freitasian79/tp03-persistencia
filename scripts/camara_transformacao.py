@@ -170,17 +170,20 @@ def transformar_ocupacao(linha: dict) -> dict:
 
     titulo = texto(campo(linha, "titulo"))
     entidade = texto(campo(linha, "entidade"))
+    entidade_uf = texto(campo(linha, "entidadeUF"))
+    entidade_pais = texto(campo(linha, "entidadePais"))
     ano_ini = inteiro(campo(linha, "anoInicio"))
     ano_fim = inteiro(campo(linha, "anoFim"))
-    chave = hash_curto(id_dep, titulo, entidade, str(ano_ini), str(ano_fim))
+    chave = hash_curto(id_dep, titulo, entidade, entidade_uf, entidade_pais, str(ano_ini), str(ano_fim))
 
     return {
         "_id": f"ocup_{id_dep}_{chave}",
         "id_deputado": id_dep,
+        "uri": texto(campo(linha, "uri")),
         "titulo": titulo,
         "entidade": entidade,
-        "entidadeUF": texto(campo(linha, "entidadeUF")),
-        "entidadePais": texto(campo(linha, "entidadePais")),
+        "entidadeUF": entidade_uf,
+        "entidadePais": entidade_pais,
         "anoInicio": ano_ini,
         "anoFim": ano_fim,
     }

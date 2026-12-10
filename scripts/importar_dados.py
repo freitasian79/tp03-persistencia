@@ -9,6 +9,7 @@ import argparse
 import csv
 import logging
 import zipfile
+from collections import Counter
 from contextlib import ExitStack
 from io import TextIOWrapper
 from pathlib import Path
@@ -51,10 +52,26 @@ def escolher_csv(nomes: list[str], prefixo: str) -> str:
     raise ValueError(f"Não existe CSV com prefixo {prefixo} dentro do ZIP")
 
 
+def carregar_detalhes_frentes(pasta: Path) -> dict[str, dict]:
+    arquivo = pasta / "frentesDetalhes.csv"
+    campos = {
+        "id_frente", "situacao", "telefone", "email", "urlDocumento",
+        "coordenador_id", "coordenador_nome", "coordenador_partido", "coordenador_uf",
+    }
+    with arquivo.open(encoding="utf-8-sig", newline="") as entrada:
+        leitor = csv.DictReader(entrada, delimiter=";")
+        faltando = campos - set(leitor.fieldnames or [])
+        if faltando:
+            raise ValueError(f"Colunas ausentes em {arquivo.name}: {', '.join(sorted(faltando))}")
+        return {campo(linha, "id_frente"): linha for linha in leitor}
+
+
 def importar_frentes(
     db: Database,
     leitor: csv.DictReader,
     nome_csv: str,
+    detalhes: dict[str, dict],
+    ids_deputados: set[str],
     limite: int = 0,
     tamanho_lote: int = 1000,
 ) -> dict:
@@ -62,6 +79,8 @@ def importar_frentes(
     frentes: dict[str, dict] = {}
     membros_por_frente: dict[str, set[str]] = {}
     ignorados = 0
+    orfaos = 0
+    duplicatas = 0
 
     for linha in leitor:
         id_frente = texto(campo(linha, "id"))
@@ -79,17 +98,37 @@ def importar_frentes(
                 "situacao": None,
                 "telefone": None,
                 "email": None,
-                "keywords": [],
+                "urlDocumento": None,
+                "coordenador": None,
                 "deputados_ids": [],
             }
             membros_por_frente[id_frente] = set()
 
         id_dep = texto(campo(linha, "deputado_.id"))
-        if id_dep and id_dep.isdigit():
+        if id_dep not in ids_deputados:
+            orfaos += 1
+        elif id_dep in membros_por_frente[id_frente]:
+            duplicatas += 1
+        else:
             membros_por_frente[id_frente].add(id_dep)
 
     for id_frente, doc in frentes.items():
         doc["deputados_ids"] = sorted(membros_por_frente[id_frente])
+        if id_frente not in detalhes:
+            raise ValueError(f"Detalhes não encontrados para a frente {id_frente}")
+        detalhe = detalhes[id_frente]
+        for nome in ("situacao", "telefone", "email", "urlDocumento"):
+            doc[nome] = texto(campo(detalhe, nome))
+        coordenador_id = texto(campo(detalhe, "coordenador_id"))
+        if coordenador_id and coordenador_id not in ids_deputados:
+            orfaos += 1
+            coordenador_id = None
+        doc["coordenador"] = {
+            "id_deputado": coordenador_id,
+            "nome": texto(campo(detalhe, "coordenador_nome")),
+            "siglaPartido": texto(campo(detalhe, "coordenador_partido")),
+            "siglaUf": texto(campo(detalhe, "coordenador_uf")),
+        }
 
     registros = list(frentes.values())
     if limite:
@@ -104,11 +143,16 @@ def importar_frentes(
     if ops:
         db["frentes"].bulk_write(ops, ordered=False)
 
-    logger.info("frentes: %d frentes consolidadas, %d linhas ignoradas", len(registros), ignorados)
+    logger.info(
+        "frentes: %d frentes consolidadas, %d linhas ignoradas, %d referências órfãs, %d membros repetidos",
+        len(registros), ignorados, orfaos, duplicatas,
+    )
     return {
         "colecao": "frentes",
         "registros_processados": len(registros),
         "linhas_ignoradas": ignorados,
+        "referencias_orfas": orfaos,
+        "duplicatas_descartadas": duplicatas,
         "csv": nome_csv,
     }
 
@@ -124,6 +168,10 @@ def importar_colecao(
         raise ValueError(f"Coleção não suportada: {colecao}")
     if limite < 0 or tamanho_lote < 1:
         raise ValueError("Limite deve ser >= 0; lote deve ser >= 1")
+
+    ids_deputados = set(db["deputados"].distinct("id_deputado")) if colecao != "deputados" else set()
+    if colecao != "deputados" and not ids_deputados:
+        raise ValueError("Importe a coleção deputados antes das coleções relacionadas")
 
     with ExitStack() as stack:
         if zipfile.is_zipfile(arquivo):
@@ -147,17 +195,36 @@ def importar_colecao(
                 db,
                 leitor,
                 nome_csv,
+                carregar_detalhes_frentes(arquivo.parent),
+                ids_deputados,
                 limite=limite,
                 tamanho_lote=tamanho_lote,
             )
 
         ops, total, ignorados = [], 0, 0
+        chaves = set()
+        motivos = Counter()
+        duplicatas = 0
+        orfaos = 0
         for linha in leitor:
             try:
                 registro = TRANSFORMAR[colecao](linha)
-            except ValueError:
+            except ValueError as erro:
                 ignorados += 1
+                motivos[str(erro)] += 1
                 continue
+
+            if colecao != "deputados" and registro["id_deputado"] not in ids_deputados:
+                orfaos += 1
+                ignorados += 1
+                motivos["Deputado inexistente"] += 1
+                continue
+            if registro["_id"] in chaves:
+                duplicatas += 1
+                ignorados += 1
+                motivos["Registro duplicado"] += 1
+                continue
+            chaves.add(registro["_id"])
 
             ops.append(ReplaceOne({"_id": registro["_id"]}, registro, upsert=True))
             total += 1
@@ -173,10 +240,15 @@ def importar_colecao(
             db[colecao].bulk_write(ops, ordered=False)
 
     logger.info("%s: %d registros processados, %d linhas ignoradas", colecao, total, ignorados)
+    for motivo, quantidade in motivos.items():
+        logger.info("%s: %s (%d)", colecao, motivo, quantidade)
     return {
         "colecao": colecao,
         "registros_processados": total,
         "linhas_ignoradas": ignorados,
+        "referencias_orfas": orfaos,
+        "duplicatas_descartadas": duplicatas,
+        "motivos_descartes": dict(motivos),
         "csv": nome_csv,
     }
 
